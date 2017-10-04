@@ -1,3 +1,5 @@
+    highlight v3.39
+
 Highlight Wiki Home
 ===================
 
@@ -32,7 +34,7 @@ Original material from Highlight’s official Wiki and documentation was reused/
 Contributing
 ============
 
-Needlsess to say, this Wiki is open to users’ contributions. 
+Needlsess to say, this Wiki is open to users’ contributions.
 
 By contributing contents to this Wiki you shall implicitly accept that others might reuse these contents in other projects without restrictions.
 
