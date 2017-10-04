@@ -1,3 +1,8 @@
+    highlight v3.39 | Lua 5.3
+
+Lua 5.3 Quick References
+========================
+
 Quick references to Lua scripting for Highlight’s lang, theme and plugin files.
 
 ------------------------------------------------------------------------
@@ -5,6 +10,7 @@ Quick references to Lua scripting for Highlight’s lang, theme and plugin files
 **Table of Contents**
 
 <!-- #toc -->
+-   [Lua Scripting](#lua-scripting)
 -   [External Links](#external-links)
     -   [Lua References](#lua-references)
     -   [Books on Lua](#books-on-lua)
