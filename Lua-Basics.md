@@ -48,7 +48,7 @@ Often Highlight language definitions fail to work as expected due to improper us
 Quoted Literal Strings
 ----------------------
 
-Quoted literal strings (aka *short literal strings*) can be delimited by matching single (`'`) or double (`"`) quotes, and can contain the following escape sequences:
+Quoted literal strings (aka *short literal strings*) are delimited by a pair of matching single (`'`) or double (`"`) quotes, and can contain the following escape sequences:
 
 -   `\a` — Bell
 -   `\b` — Backspace
@@ -73,7 +73,11 @@ Furthermore:
 Bracketed Literal Strings
 -------------------------
 
-Bracketed literal string are delimited by *long brackets* — ie: enclosed in a pair of double square brackets, each pair containing an equal number (zero or more) of equal signs. Eg: `[[ … ]]`, `[=[ … ]=]`, `[====[ … ]====]`.
+Bracketed literal string are delimited by *long brackets* — ie: enclosed in a pair of double square brackets, each pair containing an equal number (zero or more) of equal signs:
+
+- `[[ … ]]`
+- `[=[ … ]=]`
+- `[====[ … ]====]`
 
 The number of equal signs in a long bracket pair defines its “level”:
 
