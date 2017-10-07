@@ -14,6 +14,7 @@ Some brief reminders about Lua syntax rules to be observed in scripting Highligh
 -   [Strings](#strings)
     -   [Quoted Literal Strings](#quoted-literal-strings)
     -   [Bracketed Literal Strings](#bracketed-literal-strings)
+    -   [Which Type of String Should I Use?](#which-type-of-string-should-i-use)
 
 <!-- /toc -->
 
@@ -75,9 +76,9 @@ Bracketed Literal Strings
 
 Bracketed literal string are delimited by *long brackets* — ie: enclosed in a pair of double square brackets, each pair containing an equal number (zero or more) of equal signs:
 
-- `[[ … ]]`
-- `[=[ … ]=]`
-- `[====[ … ]====]`
+-   `[[ … ]]`
+-   `[=[ … ]=]`
+-   `[====[ … ]====]`
 
 The number of equal signs in a long bracket pair defines its “level”:
 
@@ -88,3 +89,22 @@ This type of literal string has a long format — ie: it can span across multipl
 > For convenience, when the opening long bracket is immediately followed by a newline, the newline is not included in the string.
 
 Escape sequences are *not* interpreted in this type string (they are treated as raw strings).
+
+Which Type of String Should I Use?
+----------------------------------
+
+In the context of Highlight language definitions, you will notice that most existing language files employ bracketed strings for regular espression definition, and quoted strings for simple text (like `Description`, or `Keywords` List entries).
+
+The reason bracketed strings are better for regular espressions strings is because this type of string doesn’t interpret escape sequences, which are used by regular expressions and are an integral part of their definition. Also, some characters need to be escaped by a `\` inside regular expressions (eg: `\(.*?\)`), which in quoted strings would be interpreted as “escapes not forming a valid escape sequence” ([see above](##quoted-literal-strings)).
+
+Usually, long brackets with a level &gt;= 1 (ie: containing one or more equal signs: `[=[`, `[==[`, etc) are safer than level-0 long brackets (ie: `[[`) because often a regular expression can contain two closing square brackets in a row (eg: `[[ [\(\)[\]] ]]`), which would be prematurely interpreted by Lua as the string’s closing delimiter, or it can end with a square bracket which might be wrongly interpreted as the first bracket of an unspaced closing pair-delimiter (eg: `[[[a-zA-Z]]]`) — to avoid this, remember to always pad the bracket delimiters with spaces; Highlight will strip the string of leading and trailing whitespaces:
+
+> If a raw string content starts with “`[`” or ends with “`]`”, pad the paranthesis with space to avoid a syntax error. Highlight will strip the string.
+>
+> ([Highlight Wiki » File format](http://www.andre-simon.de/dokuwiki/doku.php?id=en:highlight_file_format))
+
+Beside avoiding the pitfalls just mentioned, padded strings with level &gt;= 1 long brackets are also going to be easier to read for others who will examine your language definitions. Compare the previous examples with their padded level-1 counterparts:
+
+-   `[[ [\(\)[\]] ]]` vs `[=[ [\(\)[\]] ]=]`
+-   `[[[a-zA-Z]]]` vs `[=[ [a-zA-Z] ]=]`
+
