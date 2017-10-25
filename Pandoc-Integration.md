@@ -14,7 +14,7 @@ This page provides useful information on how to integrate Highlight into Markdow
     -   [Pandoc](#pandoc)
     -   [PP](#pp)
     -   [Highlight Macros](#highlight-macros)
--   [Further Reading](#further-reading)
+-   [Further Reading and Live Examples](#further-reading-and-live-examples)
 
 <!-- /toc -->
 
@@ -64,8 +64,8 @@ If you intend using Highlight pp-macros, you are strongly adviced to check regul
 
 The macros in the `/examples/pandoc/` folder are intended mainly as a starting example of how to integrate Highlight into pandoc workflow, and they may not reflect the latest release of the macros found on the Pandoc Goodies project.
 
-Further Reading
-===============
+Further Reading and Live Examples
+=================================
 
 -   Highlight `/examples/pandoc/`:
     -   [Using Highlight With Pandoc](http://htmlpreview.github.io/?https://github.com/andre-simon/highlight/blob/master/examples/pandoc/README.html) — Live HTML preview
