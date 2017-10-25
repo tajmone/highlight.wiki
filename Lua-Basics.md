@@ -1,4 +1,4 @@
-    highlight v3.39 | Lua 5.3
+    Highlight v3.39 | Lua 5.3
 
 Basic Lua Notions for Highlight Scripting
 =========================================

@@ -1,4 +1,4 @@
-    highlight v3.39
+    Highlight v3.39
 
 Highlight Wiki Home
 ===================
