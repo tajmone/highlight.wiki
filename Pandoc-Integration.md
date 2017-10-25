@@ -1,6 +1,6 @@
         Highlight v3.39 | pandoc v1.19.2.1 | PP v2.0
 
-Integrating Highligth in Pandoc Workflow
+Integrating Highlight in Pandoc Workflow
 ========================================
 
 This page provides useful information on how to integrate Highlight into Markdown and reStructuredText source documents processed by pandoc.
