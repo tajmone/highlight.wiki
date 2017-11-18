@@ -1,4 +1,4 @@
-    highlight v3.40
+    Highlight v3.40
 
 # Command Line Help
 
