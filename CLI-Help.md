@@ -1,14 +1,13 @@
-    highlight v3.39
+    highlight v3.40
 
-Command Line Help
-=================
+# Command Line Help
 
 For a quick-reference, here’s the text output of the `highlight --help` command:
 
     USAGE: highlight [OPTIONS]... [FILES]...
-
+    
     General options:
-
+    
      -B, --batch-recursive=<wc>     convert all matching files, searches subdirs
                                       (Example: -B '*.cpp')
      -D, --data-dir=<directory>     set path to data directory (deprecated)
@@ -36,10 +35,10 @@ For a quick-reference, here’s the text output of the `highlight --help` comman
          --stdout                   output to stdout (batch mode, --print-style)
          --validate-input           test if input is text, remove Unicode BOM
          --version                  print version and copyright information
-
-
+    
+    
     Output formatting options:
-
+    
      -O, --out-format=<format>      output file in given format
                                       <format>=[html, xhtml, latex, tex, odt, rtf,
                                       ansi, xterm256, truecolor, bbcode, pango, svg]
@@ -75,10 +74,10 @@ For a quick-reference, here’s the text output of the `highlight --help` comman
          --kw-case=<case>           change case of case insensitive keywords
                                       <case> =  [upper, lower, capitalize]
          --no-trailing-nl           omit trailing newline
-
-
+    
+    
     (X)HTML output options:
-
+    
      -a, --anchors                  attach anchor to line numbers
      -y, --anchor-prefix=<str>      set anchor name prefix
      -N, --anchor-filename          use input file name as anchor prefix
@@ -89,32 +88,32 @@ For a quick-reference, here’s the text output of the `highlight --help` comman
          --inline-css               output CSS within each tag (verbose output)
          --enclose-pre              enclose fragmented output with pre tag 
                                       (assumes -f)
-
-
+    
+    
     LaTeX output options:
-
+    
      -b, --babel                    disable Babel package shorthands
      -r, --replace-quotes           replace double quotes by \dq{}
-         --beamer                   replace newline sequence for the Beamer package
+         --beamer                   adapt output for the Beamer package
          --pretty-symbols           improve appearance of brackets and other symbols
-
-
+    
+    
     RTF output options:
-
+    
          --page-color               include page color attributes
      -x, --page-size=<ps>           set page size 
                                       <ps> = [a3, a4, a5, b4, b5, b6, letter]
          --char-styles              include character stylesheets
-
-
+    
+    
     SVG output options:
-
+    
          --height                   set image height (units allowed)
          --width                    set image width (see --height)
-
-
+    
+    
     GNU source-highlight compatibility options:
-
+    
          --doc                      create stand alone document
          --no-doc                   cancel the --doc option
          --css=filename             the external style sheet filename
@@ -127,8 +126,8 @@ For a quick-reference, here’s the text output of the `highlight --help` comman
          --output-dir=path          output directory
          --failsafe                 if no language definition is found for the
                                       input, it is simply copied to the output
-
-
+    
+    
     If no in- or output files are specified, stdin and stdout will be used.
     HTML will be generated unless an other output format is given. Style definitions
     are stored in highlight.css (HTML, XHTML, SVG) or highlight.sty (LaTeX, TeX)
@@ -137,5 +136,5 @@ For a quick-reference, here’s the text output of the `highlight --help` comman
     Wrapping lines with -V or -W will cause faulty highlighting of long single
     line comments and directives. Use with caution.
     See README files how to apply plug-ins to customize the output.
-
+    
     Updates and information: http://www.andre-simon.de/
