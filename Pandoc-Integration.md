@@ -1,6 +1,4 @@
-``` 
     Highlight v3.40 | pandoc v2.0.2 | PP v2.0
-```
 
 # Integrating Highlight in Pandoc Workflow
 
