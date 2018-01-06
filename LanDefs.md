@@ -12,10 +12,15 @@ Useful references for creating your own Highlight syntax definition files.
 <!-- MarkdownTOC autolink="true" bracket="round" autoanchor="false" lowercase="true" lowercase_only_ascii="true" uri_encoding="true" depth="3" -->
 
 - [Introduction](#introduction)
+    - [Mandatory Elements](#mandatory-elements)
+    - [Highlight Defaults](#highlight-defaults)
 - [Syntax Elements](#syntax-elements)
     - [Keywords](#keywords)
     - [Comments](#comments)
     - [Strings](#strings)
+        - [Escape](#escape)
+        - [Interpolation](#interpolation)
+        - [RawPrefix](#rawprefix)
     - [PreProcessor](#preprocessor)
     - [NestedSections](#nestedsections)
     - [Description](#description)
@@ -36,10 +41,44 @@ Language definitions are Lua files with "`.lang`" extension, stored in Highlight
 
 Language definitions are documented in Highlight's [`README`][README] file, under section "__[3.2 LANGUAGE DEFINITIONS][README 3.2]__". The [`README_PLUGINS`][README_PLUGINS] file contains useful information too.
 
+## Mandatory Elements
+
+The bare minimum definitions required for a langDef file to be valid are:
+
+- [`Description`][Description]
+- [`Keywords`][Keywords]
+
+If a langDef file doesn't provide these definitions, Highlight will raise an
+error. All other definitions are optional.
+
+## Highlight Defaults
+
+Highlight provides a default definition to the following syntax elements:
+
+- [`Identifiers`][Identifiers]
+- [`Digits`][Digits]
+- [`Escape`][Escape]
+
+All other definition are empty/false by default.
 
 # Syntax Elements
 
 The full list of supported syntax elements, one by one, with their [official documentation description][README 3.2] followed by comments and examples.
+
+|                 ELEMENT                  |      TYPE      | REQUIREMENT |
+|------------------------------------------|----------------|-------------|
+| [`Comments`][Comments]                   | table          |             |
+| [`Description`][Description]             | string         | mandatory   |
+| [`Digits`][Digits]                       | string (RegEx) |             |
+| [`EnableIndentation`][EnableIndentation] | boolean        |             |
+| [`Identifiers`][Identifiers]             | string (RegEx) |             |
+| [`IgnoreCase`][IgnoreCase]               | boolean        |             |
+| [`Keywords`][Keywords]                   | table          | mandatory   |
+| [`NestedSections`][NestedSections]       | table          |             |
+| [`Operators`][Operators]                 | string (RegEx) |             |
+| [`PreProcessor`][PreProcessor]           | table          |             |
+| [`Strings`][Strings]                     | table          |             |
+
 
 ## Keywords
 
@@ -81,6 +120,61 @@ Strings = { Delimiter|DelimiterPairs={Open, Close, Raw?}, Escape?, Interpolation
   RawPrefix:         String, defines raw string indicator (optional)
   AssertEqualLength: Boolean, set true if delimiters must have the same length
 ```
+
+### Escape
+
+    Escape:            String, regex of escape sequences (optional)
+
+- [Wikipedia: Escape sequences in C]
+
+If the language at hand supports escape sequences, define a RegEx pattern to capture them.
+
+#### HL Default Value
+
+Highlight's default built-in `Escape` definition:
+
+    Escape=[=[ \\u[[:xdigit:]]{4}|\\\d{3}|\\x[[:xdigit:]]{2}|\\[ntvbrfa\\\?'"] ]=],
+
+#### Restricting Escape Sequences to Strings
+
+Escape sequences are not restricted to occur inside strings only, they will be matched anywhere in the source code (some languages, like Perl and Bash, allow their use anywhere). Usually this doesn't constitute a problem, but in some languages this uncostrained behaviour might cause false positives matches; in such cases you'll need to restrict escape sequences occurence to inside-strings context only by implementing a custom hook via the `OnStateChange()` function:
+
+``` lua
+function OnStateChange(oldState, newState, token, kwgroup)
+  if newState==HL_ESC_SEQ and oldState~=HL_STRING then
+    return HL_STANDARD
+  end
+  return newState
+end
+```
+
+
+### Interpolation
+
+    String, regex of interpolation sequences (optional)
+
+- [Wikipedia: String interpolation]
+
+To understand interpolation, let's take Javascript as an example:
+
+``` javascript
+var apples = 6;
+console.log(`There are ${apples} apples in the basket!`);
+```
+    
+… which will otuput:
+
+    There are 6 apples in the basket!
+
+The `Interpolation` definition for JavaScript is:
+
+``` lua
+Interpolation=[=[ \$\{.+?\} ]=],
+```
+
+### RawPrefix
+
+    RawPrefix:         String, defines raw string indicator (optional)
 
 ## PreProcessor
 
@@ -138,6 +232,8 @@ IgnoreCase:        Boolean, set true if keyword case should be ignored
 ```
 
 
+
+
 # External Links
 
 - [`README`][README] (HL v3.41):
@@ -165,3 +261,23 @@ IgnoreCase:        Boolean, set true if keyword case should be ignored
 [README_PLUGINS 3]: https://github.com/andre-simon/highlight/blob/3.41/README_PLUGINS#L70 "Highlight v3.41 README_PLUGINS » 3. SYNTAX CHUNK ELEMENTS"
 
 [README_PLUGINS HL States]: https://github.com/andre-simon/highlight/blob/3.41/README_PLUGINS#L95 "Highlight v3.41 README_PLUGINS » List of internal highlighting states variables"
+
+[Wikipedia: Escape sequences in C]: https://en.wikipedia.org/wiki/Escape_sequences_in_C "Wikipedia: Escape sequences in C"
+
+[Wikipedia: String interpolation]: https://en.wikipedia.org/wiki/String_interpolation "Wikipedia: String interpolation"
+
+[Comments]: #comments
+[Description]: #description
+[Digits]: #digits
+[EnableIndentation]: #enableindentation
+[Identifiers]: #identifiers
+[IgnoreCase]: #ignorecase
+[Keywords]: #keywords
+[NestedSections]: #nestedsections
+[Operators]: #operators
+[PreProcessor]: #preprocessor
+[Strings]: #strings
+[Escape]: #escape "Strings { Escape? }"
+[Interpolation]: #interpolation "Strings { Interpolation? }"
+[RawPrefix]: #rawprefix "Strings { RawPrefix? }"
+
