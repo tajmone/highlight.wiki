@@ -185,6 +185,19 @@ PreProcessor = { Prefix, Continuation? }
   Continuation:  String, contains line continuation character (optional).
 ```
 
+This element is treated by Highlight parser in a similar way to single-line comments: it swallows up everything from the matching Prefix up to the end of the line — but unlike comment lines (which can't contain further syntax elements), the parser will still be looking for some syntax elements (in the current line) which might be reasonably found within a line of preprocessor directives, ie: strings and comments (and within strings: escape sequences and interpolation, if supported); but once these elements are dealt with, the parser will resume the PreProcessor state to carry on parsing the rest of the line.
+
+Furthermore, the `Continuation` character allows this element to span across multiple line (without the need of an opening and closing pair, unlike multiline comments do).
+
+Here is an example of C/C++ `PreProcessor` definition:
+
+``` lua
+PreProcessor = {  -- C/C++ PreProcessor example:
+  Prefix=[=[ # ]=],  -- Hash char ('#') marks beginning of preprocessor line
+  Continuation="\\", -- Backslash ('\') marks continuation of preprocessor line
+}
+```
+
 ## NestedSections
 
 ```
