@@ -29,6 +29,7 @@ Useful references for creating your own Highlight syntax definition files.
     - [Operators](#operators)
     - [EnableIndentation](#enableindentation)
     - [IgnoreCase](#ignorecase)
+- [Related Wiki Pages](#related-wiki-pages)
 - [External Links](#external-links)
 
 <!-- /MarkdownTOC -->
@@ -226,6 +227,21 @@ Identifiers:       String, Regular expression which defines identifiers
                    (optional)
 ```
 
+
+`Identifiers` is for the parser internal use, and it has no corresponding syntax element in the final output (ie: it doesn't produce any `<span>` or class, in html)
+
+The definition of `Identifiers` is the RegEx pattern used by the parser to identify eligible tokens to be evalued against `Keyword`s lists — ie: only tokens matching the `Identifiers` pattern are searched in these lists. It doesn't affect RegEx-defined `Keyword`s, though.
+
+This is an important point to grasp because `Keyword`s have a high priority over other element; therefore a too broad `Identifiers` pattern might prevent some tokens to be passed on to parsing of lower-priority elements (it seems that tokens matching as `Identifiers` are consumed even if they don't actaully match any kewyords).
+
+__HL Default Value__
+
+Highlight’s default built-in `Identifiers` definition:
+
+``` lua
+Identifiers=[=[ [a-zA-Z_]\w* ]=] 
+```
+
 ## Operators
 
 ```
@@ -245,7 +261,10 @@ IgnoreCase:        Boolean, set true if keyword case should be ignored
 ```
 
 
+# Related Wiki Pages
 
+- [Debugging Language Definitions][LangDefs-Debugging]
+- [Lua-Basics][Lua-Basics]
 
 # External Links
 
@@ -259,6 +278,9 @@ IgnoreCase:        Boolean, set true if keyword case should be ignored
 
 
 
+[LangDefs-Debugging]: ./LangDefs-Debugging "See Wiki page 'Debugging Language Definitions'"
+
+[Lua-Basics]: ./Lua-Basics "See Wiki page 'Lua Basics'"
 
 
 
