@@ -1,21 +1,22 @@
-    Highlight v3.40
+    Highlight v3.41
 
 # Highlight Wiki Home
 
 Welcome to Tristano’s Wiki for [**Highlight**](http://www.andre-simon.de/doku/highlight/en/highlight.php), the cross-platform syntax highlighter by André Simon.
 
+
 -----
 
 **Table of Contents**
 
-<!-- #toc -->
+<!-- MarkdownTOC autolink="true" bracket="round" autoanchor="false" lowercase="true" lowercase_only_ascii="true" uri_encoding="true" depth="3" -->
 
-  - [About This Wiki](#about-this-wiki)
-  - [Credits](#credits)
-  - [Contributing](#contributing)
-  - [External Links](#external-links)
+- [About This Wiki](#about-this-wiki)
+- [Credits](#credits)
+- [Contributing](#contributing)
+- [External Links](#external-links)
 
-<!-- /toc -->
+<!-- /MarkdownTOC -->
 
 -----
 
