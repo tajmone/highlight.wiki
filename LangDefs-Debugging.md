@@ -13,6 +13,7 @@ Useful references on how to debug syntax definition files to pinpoint issue.
 
 - [Introduction](#introduction)
 - [State IDs Plugin](#state-ids-plugin)
+- [Related Wiki Pages](#related-wiki-pages)
 
 <!-- /MarkdownTOC -->
 
@@ -115,6 +116,13 @@ You'll' also notice that `syntaxUpdate()` is being called twice for tokens insid
 In complex language definitions, the parser might go through multiple updates to evaluate each token, depending on the token's context and the definitions provided by the syntax, but especially if there are custom rules hooked into `OnStateChange()` that force it to return with custom values (eg: `HL_REJECT`, `HL_STANDARD`, etc.).
 
 Playing around with the [state-IDs plugin] and following the parser's syntax updates and state changes with various input examples and languages — while studying their syntax definition code — is a great way to gain insights on Highlight's internals and how custom code in the hook functions can alter the parser's behaviour.
+
+# Related Wiki Pages
+
+- [Parser-States][Parser-States]
+
+
+[Parser-States]: ./Parser-States "See Wiki page 'Parser-States' for insights into Highlight's parser workflow"
 
 
 
