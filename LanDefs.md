@@ -12,23 +12,23 @@ Useful references for creating your own Highlight syntax definition files.
 <!-- MarkdownTOC autolink="true" bracket="round" autoanchor="false" lowercase="true" lowercase_only_ascii="true" uri_encoding="true" depth="3" -->
 
 - [Introduction](#introduction)
-    - [Mandatory Elements](#mandatory-elements)
-    - [Highlight Defaults](#highlight-defaults)
+  - [Mandatory Elements](#mandatory-elements)
+  - [Highlight Defaults](#highlight-defaults)
 - [Syntax Elements](#syntax-elements)
-    - [Keywords](#keywords)
-    - [Comments](#comments)
-    - [Strings](#strings)
-        - [Escape](#escape)
-        - [Interpolation](#interpolation)
-        - [RawPrefix](#rawprefix)
-    - [PreProcessor](#preprocessor)
-    - [NestedSections](#nestedsections)
-    - [Description](#description)
-    - [Digits](#digits)
-    - [Identifiers](#identifiers)
-    - [Operators](#operators)
-    - [EnableIndentation](#enableindentation)
-    - [IgnoreCase](#ignorecase)
+  - [Keywords](#keywords)
+  - [Comments](#comments)
+  - [Strings](#strings)
+    - [Escape](#escape)
+    - [Interpolation](#interpolation)
+    - [RawPrefix](#rawprefix)
+  - [PreProcessor](#preprocessor)
+  - [NestedSections](#nestedsections)
+  - [Description](#description)
+  - [Digits](#digits)
+  - [Identifiers](#identifiers)
+  - [Operators](#operators)
+  - [EnableIndentation](#enableindentation)
+  - [IgnoreCase](#ignorecase)
 - [Related Wiki Pages](#related-wiki-pages)
 - [External Links](#external-links)
 
@@ -282,7 +282,7 @@ IgnoreCase:        Boolean, set true if keyword case should be ignored
 
 [Lua-Basics]: ./Lua-Basics "See Wiki page 'Lua Basics'"
 
-
+[Parser-States]: ./Parser-States "See Wiki page 'Parser-States' for insights into Highlight's parser workflow"
 
 [README]: https://github.com/andre-simon/highlight/blob/3.41/README "Highlight v3.41 README"
 
