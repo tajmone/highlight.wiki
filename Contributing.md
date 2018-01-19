@@ -11,7 +11,7 @@ Help us build a beautiful Highlight documentation!
 - [Who Can Contribute?](#who-can-contribute)
 - [Editing The Wiki](#editing-the-wiki)
 - [A Few Editing Guidelines](#a-few-editing-guidelines)
-    - [It's Open Source](#its-open-source)
+    - [It's Free as In WTFPL](#its-free-as-in-wtfpl)
     - [Keep It Markdown](#keep-it-markdown)
     - [Mind the TOC](#mind-the-toc)
 
@@ -35,9 +35,21 @@ This Wiki is public and open to contributions: you can [edit pages and create ne
 
 # A Few Editing Guidelines
 
-## It's Open Source
+## It's Free as In WTFPL
 
 By contributing contents to this Wiki __you understand and implicitly accept__ that others might reuse these contents in other projects without restrictions.
+
+I've willingly avoided to attach any license and strings to these contents because of the intricacy of licenses relating to documentation. I'd rather openly state that people you should free to reuses these contents as they deem fit. The purpose of the Wiki is to spread knowledge on Highlight and its usage, and whoever is doing so is helping this project too. 
+
+Being a project open to users' contributions, where pages are intended to be edited over again by different people, there is not point in claiming any authorship either, except when quoting others.
+
+The philosophy behind this Wiki is very well summarized at this link:
+
+- http://www.wtfpl.net/
+
+you should visit the above link before contributing to the Wiki.
+
+If you are not at ease with the idea that your contributed contents will not carry your authorship, or that they might be reused and edited by others, without them asking your permission and/or crediting you for them, then this Wiki might not be the right thing for you, and you should consider starting a documentation project of your own, using a license that safeguards your work as you see it fit.
 
 ## Keep It Markdown
 
