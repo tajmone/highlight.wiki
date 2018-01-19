@@ -37,7 +37,7 @@ This Wiki is public and open to contributions: you can [edit pages and create ne
 
 ## It's Open Source
 
-<mark>By contributing contents to this Wiki __you understand and implicitly accept__ that others might reuse these contents in other projects without restrictions.</mark>
+By contributing contents to this Wiki __you understand and implicitly accept__ that others might reuse these contents in other projects without restrictions.
 
 ## Keep It Markdown
 
