@@ -10,7 +10,7 @@ Help us build a beautiful Highlight documentation!
 - [Why Contribute?](#why-contribute)
 - [Who Can Contribute?](#who-can-contribute)
 - [Editing The Wiki](#editing-the-wiki)
-- [A Few Editing Guidelines](#a-few-editing-guidelines)
+- [A Few Guidelines](#a-few-guidelines)
     - [It's Free as In WTFPL](#its-free-as-in-wtfpl)
     - [Keep It Markdown](#keep-it-markdown)
     - [Mind the TOC](#mind-the-toc)
@@ -33,7 +33,7 @@ If you're an experience Highlight user, consider helping the project by submitti
 
 This Wiki is public and open to contributions: you can [edit pages and create new ones directly from your browser], or you can [clone the Wiki to your local machine] and edit it just like any other Git repository.
 
-# A Few Editing Guidelines
+# A Few Guidelines
 
 ## It's Free as In WTFPL
 
