@@ -11,6 +11,7 @@ Help us build a beautiful Highlight documentation!
 - [Who Can Contribute?](#who-can-contribute)
 - [Editing The Wiki](#editing-the-wiki)
 - [A Few Editing Guidelines](#a-few-editing-guidelines)
+    - [It's Open Source](#its-open-source)
     - [Keep It Markdown](#keep-it-markdown)
     - [Mind the TOC](#mind-the-toc)
 
@@ -33,6 +34,10 @@ If you're an experience Highlight user, consider helping the project by submitti
 This Wiki is public and open to contributions: you can [edit pages and create new ones directly from your browser], or you can [clone the Wiki to your local machine] and edit it just like any other Git repository.
 
 # A Few Editing Guidelines
+
+## It's Open Source
+
+<mark>By contributing contents to this Wiki __you understand and implicitly accept__ that others might reuse these contents in other projects without restrictions.</mark>
 
 ## Keep It Markdown
 
