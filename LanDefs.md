@@ -5,36 +5,41 @@
 Useful references for creating your own Highlight syntax definition files.
 
 
+
 -----
 
 **Table of Contents**
 
-<!-- MarkdownTOC autolink="true" bracket="round" autoanchor="false" lowercase="true" lowercase_only_ascii="true" uri_encoding="true" depth="3" -->
+<!-- MarkdownTOC autolink="true" bracket="round" autoanchor="false" lowercase="only_ascii" uri_encoding="true" levels="1,2,3" -->
 
 - [Introduction](#introduction)
-  - [Mandatory Elements](#mandatory-elements)
-  - [Highlight Defaults](#highlight-defaults)
+    - [Mandatory Elements](#mandatory-elements)
+    - [Highlight Defaults](#highlight-defaults)
 - [Syntax Elements](#syntax-elements)
-  - [Keywords](#keywords)
-  - [Comments](#comments)
-  - [Strings](#strings)
-    - [Escape](#escape)
-    - [Interpolation](#interpolation)
-    - [RawPrefix](#rawprefix)
-  - [PreProcessor](#preprocessor)
-  - [NestedSections](#nestedsections)
-  - [Description](#description)
-  - [Digits](#digits)
-  - [Identifiers](#identifiers)
-  - [Operators](#operators)
-  - [EnableIndentation](#enableindentation)
-  - [IgnoreCase](#ignorecase)
+    - [Keywords](#keywords)
+    - [Comments](#comments)
+    - [Strings](#strings)
+        - [Escape](#escape)
+        - [Interpolation](#interpolation)
+        - [RawPrefix](#rawprefix)
+    - [PreProcessor](#preprocessor)
+    - [NestedSections](#nestedsections)
+    - [Description](#description)
+    - [Digits](#digits)
+    - [Identifiers](#identifiers)
+    - [Operators](#operators)
+    - [EnableIndentation](#enableindentation)
+    - [IgnoreCase](#ignorecase)
 - [Related Wiki Pages](#related-wiki-pages)
 - [External Links](#external-links)
+    - [Highlight Documentation](#highlight-documentation)
+    - [Programming Languages References](#programming-languages-references)
 
 <!-- /MarkdownTOC -->
 
 -----
+
+
 
 # Introduction
 
@@ -269,6 +274,8 @@ IgnoreCase:        Boolean, set true if keyword case should be ignored
 
 # External Links
 
+## Highlight Documentation
+
 - [`README`][README] (HL v3.41):
     - "[3.2 LANGUAGE DEFINITIONS][README 3.2]"
         - [List of HL internal states variables][README HL States]
@@ -276,6 +283,18 @@ IgnoreCase:        Boolean, set true if keyword case should be ignored
     - "[3. SYNTAX CHUNK ELEMENTS][README_PLUGINS 3]"
         - [List of HL internal states variables][README_PLUGINS HL States]
 
+## Programming Languages References
+
+- [Syntax Across Languages] — by Pascal Rigaux «Pixel». A comprehensive comparative document listing the various syntax elements of numerous languages.
+    + [Various » tokens] — this sections contains RegExs definitions of identifiers in various languages.
+- [Syntax Across Languages (sorted by languages)]
+
+
+[Syntax Across Languages]: http://rigaux.org/language-study/syntax-across-languages.html "Visit the 'Syntax Across Languages' page"
+
+[Various » tokens]: http://rigaux.org/language-study/syntax-across-languages/Vrs.html#VrsTkns "View the 'tokens' section of the 'Syntax Across Languages' page"
+
+[Syntax Across Languages (sorted by languages)]: http://rigaux.org/language-study/syntax-across-languages-per-language/ "Visit the 'Syntax Across Languages' page (sorted by languages version)"
 
 
 
