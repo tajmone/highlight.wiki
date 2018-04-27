@@ -127,6 +127,11 @@ Strings = { Delimiter|DelimiterPairs={Open, Close, Raw?}, Escape?, Interpolation
   AssertEqualLength: Boolean, set true if delimiters must have the same length
 ```
 
+
+For examples of string in different programming languages, see this excellent page by Pascal Rigaux:
+
+- [Syntax Across Languages] » [Strings » strings]
+
 ### Escape
 
     Escape:            String, regex of escape sequences (optional)
@@ -177,6 +182,11 @@ The `Interpolation` definition for JavaScript is:
 ``` lua
 Interpolation=[=[ \$\{.+?\} ]=],
 ```
+
+
+For examples of string interpolation in different programming languages, see this excellent page by Pascal Rigaux:
+
+- [Syntax Across Languages] » [Strings » strings]
 
 ### RawPrefix
 
@@ -247,6 +257,10 @@ Highlight’s default built-in `Identifiers` definition:
 Identifiers=[=[ [a-zA-Z_]\w* ]=] 
 ```
 
+For examples of regular expressions definitions for identifiers of different programming languages, see this excellent page by Pascal Rigaux:
+
+- [Syntax Across Languages] » [Various » tokens]
+
 ## Operators
 
 ```
@@ -287,12 +301,15 @@ IgnoreCase:        Boolean, set true if keyword case should be ignored
 
 - [Syntax Across Languages] — by Pascal Rigaux «Pixel». A comprehensive comparative document listing the various syntax elements of numerous languages.
     + [Various » tokens] — this sections contains RegExs definitions of identifiers in various languages.
+    + [Strings » strings] — section on strings in various languages.
 - [Syntax Across Languages (sorted by languages)]
 
 
 [Syntax Across Languages]: http://rigaux.org/language-study/syntax-across-languages.html "Visit the 'Syntax Across Languages' page"
 
 [Various » tokens]: http://rigaux.org/language-study/syntax-across-languages/Vrs.html#VrsTkns "View the 'tokens' section of the 'Syntax Across Languages' page"
+
+[Strings » strings]: http://rigaux.org/language-study/syntax-across-languages/Strng.html#StrngStrng "View the 'strings' section of the 'Syntax Across Languages' page"
 
 [Syntax Across Languages (sorted by languages)]: http://rigaux.org/language-study/syntax-across-languages-per-language/ "Visit the 'Syntax Across Languages' page (sorted by languages version)"
 
