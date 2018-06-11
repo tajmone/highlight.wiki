@@ -1,0 +1,77 @@
+################################################################################
+# Tristano’s Wiki for Highlight, the cross-platform syntax highlighter:        #
+# https://github.com/tajmone/highlight/wiki                                    #
+################################################################################
+
+# Set Git's default behaviour to text-files autodetection, in case users don't
+# have `core.autocrlf` set:
+* text=auto
+
+# ==============================================================================
+#                      File Extensions Setting: Text/Binary                     
+# ==============================================================================
+# Explicitly declare all used file extensions as either text or binary, and tell
+# Git how to handle line-endings normalization.
+
+
+## =================
+## LANGDEFS & THEMES
+## =================
+*.lang         text
+*.theme        text
+
+## ===================
+## DOCUMENTATION FILES
+## ===================
+*.docx       binary
+*.markdown   text
+*.md         text
+*.pdf        binary
+*.txt        text
+COPYING      text
+LICENSE      text
+
+## ============
+## CONFIG FILES
+## ============
+.editorconfig  text
+.gitattributes text
+.gitconfig     text
+.gitignore     text
+.gitmodules    text
+
+## ========
+## GRAPHICS
+## ========
+*.bmp          binary
+*.gif          binary
+*.icns         binary
+*.ico          binary
+*.jpeg         binary
+*.jpg          binary
+*.png          binary
+
+
+# ==============================================================================
+#                                GitHub Linguist                                
+# ==============================================================================
+# Just some Linguist settings, hoping that the Wiki will highlight correctly
+# the code blocks syntax.
+# https://github.com/github/linguist
+#
+# Manually define/override some extension so that GitHub's Linguist library can
+# use proper syntax highlighting on GitHub's WebUI.
+
+## =================
+## LANGDEFS & THEMES
+## =================
+*.lang         linguist-language=Lua
+*.theme        linguist-language=Lua
+
+## Sample Patterns
+## ---------------------------
+# *.ext    linguist-detectable=true
+# *.ext    linguist-documentation=true
+# *.ext    linguist-generated=true
+# *.ext    linguist-language=LANG
+# *.ext    linguist-vendored=true
