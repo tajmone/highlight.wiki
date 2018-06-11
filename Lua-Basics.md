@@ -4,25 +4,26 @@
 
 Some brief reminders about Lua syntax rules to be observed in scripting Highlight language definitions, themes and plugins.
 
+
 -----
 
 **Table of Contents**
 
-<!-- #toc -->
+<!-- MarkdownTOC autolink="true" bracket="round" autoanchor="false" lowercase="only_ascii" uri_encoding="true" levels="1,2,3" -->
 
-  - [Identifiers](#identifiers)
-  - [Strings](#strings)
-      - [Quoted Literal Strings](#quoted-literal-strings)
-      - [Bracketed Literal Strings](#bracketed-literal-strings)
-      - [Which Type of String Should I Use?](#which-type-of-string-should-i-use)
+- [Identifiers](#identifiers)
+- [Strings](#strings)
+    - [Quoted Literal Strings](#quoted-literal-strings)
+    - [Bracketed Literal Strings](#bracketed-literal-strings)
+    - [Which Type of String Should I Use?](#which-type-of-string-should-i-use)
 
-<!-- /toc -->
+<!-- /MarkdownTOC -->
 
 -----
 
 # Identifiers
 
-  - [Lua 5.3 Reference Manual » 3.1 – Lexical Conventions](https://www.lua.org/manual/5.3/manual.html#3.1)
+- [Lua 5.3 Reference Manual » 3.1 – Lexical Conventions](https://www.lua.org/manual/5.3/manual.html#3.1)
 
 In Lua identifiers (ie: names for variables, functions, etc.) are case sensitive; they can contain letters, digits, and underscores, but they can’t begin with a digit or be a reserved word (eg: `for`, `and`).
 
@@ -32,8 +33,8 @@ Also, avoid naming your identifiers all in uppercase in your Highlight language 
 
 # Strings
 
-  - [Lua 5.3 Reference Manual » 3.1 – Lexical Conventions](https://www.lua.org/manual/5.3/manual.html#3.1)
-  - [Lua-Users Wiki » Strings Tutorial](http://lua-users.org/wiki/StringsTutorial)
+- [Lua 5.3 Reference Manual » 3.1 – Lexical Conventions](https://www.lua.org/manual/5.3/manual.html#3.1)
+- [Lua-Users Wiki » Strings Tutorial](http://lua-users.org/wiki/StringsTutorial)
 
 There are two types of strings in Lua:
 
@@ -48,17 +49,17 @@ Often Highlight language definitions fail to work as expected due to improper us
 
 Quoted literal strings (aka *short literal strings*) are delimited by a pair of matching single (`'`) or double (`"`) quotes, and can contain the following escape sequences:
 
-  - `\a` — Bell
-  - `\b` — Backspace
-  - `\f` — Form feed
-  - `\n` — Newline
-  - `\r` — Carriage return
-  - `\t` — Horizontal tab
-  - `\v` — Vertical tab
-  - `\\` — Backslash
-  - `\"` — Double quote
-  - `\'` — Single quote
-  - `\z` — Skip following white-space characters (see below)
+- `\a` — Bell
+- `\b` — Backspace
+- `\f` — Form feed
+- `\n` — Newline
+- `\r` — Carriage return
+- `\t` — Horizontal tab
+- `\v` — Vertical tab
+- `\\` — Backslash
+- `\"` — Double quote
+- `\'` — Single quote
+- `\z` — Skip following white-space characters (see below)
 
 Furthermore:
 
@@ -72,11 +73,11 @@ Furthermore:
 
 Bracketed literal string are delimited by *long brackets* — ie: enclosed in a pair of double square brackets, each pair containing an equal number (zero or more) of equal signs:
 
-  - `[[ … ]]`
-  - `[=[ … ]=]`
-  - `[====[ … ]====]`
+- `[[ … ]]`
+- `[=[ … ]=]`
+- `[====[ … ]====]`
 
-The number of equal signs in a long bracket pair defines its “level”:
+The number of equal signs in a long bracket pair defines its "level":
 
 > … an *opening long bracket* of level 0 is written as `[[`, an opening long bracket of level 1 is written as `[=[`, and so on. A *closing long bracket* is defined similarly.
 
@@ -90,15 +91,15 @@ Escape sequences are *not* interpreted in this type string (they are treated as 
 
 In the context of Highlight language definitions, you will notice that most existing language files employ bracketed strings for regular espression definition, and quoted strings for simple text (like `Description`, or `Keywords` List entries).
 
-The reason bracketed strings are better for regular espressions strings is because this type of string doesn’t interpret escape sequences, which are used by regular expressions and are an integral part of their definition. Also, some characters need to be escaped by a `\` inside regular expressions (eg: `\(.*?\)`), which in quoted strings would be interpreted as “escapes not forming a valid escape sequence” ([see above](##quoted-literal-strings)).
+The reason bracketed strings are better for regular espressions strings is because this type of string doesn’t interpret escape sequences, which are used by regular expressions and are an integral part of their definition. Also, some characters need to be escaped by a `\` inside regular expressions (eg: `\(.*?\)`), which in quoted strings would be interpreted as "escapes not forming a valid escape sequence" ([see above](##quoted-literal-strings)).
 
 Usually, long brackets with a level \>= 1 (ie: containing one or more equal signs: `[=[ ]=]`, `[==[ ]==]`, etc) are safer than level-0 long brackets (ie: `[[ ]]`) because often a regular expression can contain two closing square brackets in a row (eg: `[[ [\(\)[\]] ]]`), which would be prematurely interpreted by Lua as the string’s closing delimiter, or it can end with a square bracket which might be wrongly interpreted as the first bracket of an unspaced closing pair-delimiter (eg: `[[[a-zA-Z]]]`) — to avoid this, remember to always pad the bracket delimiters with spaces; Highlight will strip the string of leading and trailing whitespaces:
 
-> If a raw string content starts with “`[`” or ends with “`]`”, pad the paranthesis with space to avoid a syntax error. Highlight will strip the string.
+> If a raw string content starts with "`[`" or ends with "`]`", pad the paranthesis with space to avoid a syntax error. Highlight will strip the string.
 > 
 > ([~~Highlight Wiki » File format~~](http://www.andre-simon.de/dokuwiki/doku.php?id=en:highlight_file_format))
 
 Beside avoiding the pitfalls just mentioned, padded strings with level \>= 1 long brackets are also going to be easier to read for others who will examine your language definitions. Compare the previous examples with their padded level-1 counterparts:
 
-  - `[[ [\(\)[\]] ]]` vs `[=[ [\(\)[\]] ]=]`
-  - `[[[a-zA-Z]]]` vs `[=[ [a-zA-Z] ]=]`
+- `[[ [\(\)[\]] ]]` vs `[=[ [\(\)[\]] ]=]`
+- `[[[a-zA-Z]]]` vs `[=[ [a-zA-Z] ]=]`

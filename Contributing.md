@@ -1,11 +1,10 @@
 Help us build a beautiful Highlight documentation!
 
-
 -----
 
 **Table of Contents**
 
-<!-- MarkdownTOC autolink="true" bracket="round" autoanchor="false" lowercase="true" lowercase_only_ascii="true" uri_encoding="true" depth="3" -->
+<!-- MarkdownTOC autolink="true" bracket="round" autoanchor="false" lowercase="only_ascii" uri_encoding="true" levels="1,2,3" -->
 
 - [Why Contribute?](#why-contribute)
 - [Who Can Contribute?](#who-can-contribute)
@@ -18,6 +17,7 @@ Help us build a beautiful Highlight documentation!
 <!-- /MarkdownTOC -->
 
 -----
+
 
 # Why Contribute?
 
@@ -66,7 +66,7 @@ You might have notice that most pages in this Wiki have a Table of Contents. Whe
 ```markdown
 **Table of Contents**
 
-<!-- MarkdownTOC autolink="true" bracket="round" autoanchor="false" lowercase="true" lowercase_only_ascii="true" uri_encoding="true" depth="3" -->
+<!-- MarkdownTOC autolink="true" bracket="round" autoanchor="false" lowercase="only_ascii" uri_encoding="true" levels="1,2,3" -->
 
 - [Introduction](#introduction)
 
@@ -83,9 +83,14 @@ All contributions are welcome and apreciated.
 
 Tristano Ajmone
 
+<!-----------------------------------------------------------------------------
+                               REFERENCE LINKS                                
+------------------------------------------------------------------------------>
 
+[Highlight]: http://www.andre-simon.de/doku/highlight/en/highlight.php "Visit Highlight’s homepage at www.andre-simon.de"
+[HL GitLab]: https://gitlab.com/saalen/highlight "Visit Highlight’s source repository on GitLab"
 
-[upstream Highlight repository]: https://github.com/andre-simon/highlight "Visit Highlight's upstream repo"
+[upstream Highlight repository]: https://gitlab.com/saalen/highlight "Visit Highlight’s source repository on GitLab"
 
 
 

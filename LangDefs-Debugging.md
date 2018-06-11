@@ -9,7 +9,7 @@ Useful references on how to debug syntax definition files to pinpoint issue.
 
 **Table of Contents**
 
-<!-- MarkdownTOC autolink="true" bracket="round" autoanchor="false" lowercase="true" lowercase_only_ascii="true" uri_encoding="true" depth="3" -->
+<!-- MarkdownTOC autolink="true" bracket="round" autoanchor="false" lowercase="only_ascii" uri_encoding="true" levels="1,2,3" -->
 
 - [Introduction](#introduction)
 - [State IDs Plugin](#state-ids-plugin)
@@ -18,6 +18,7 @@ Useful references on how to debug syntax definition files to pinpoint issue.
 <!-- /MarkdownTOC -->
 
 -----
+
 
 # Introduction
 
@@ -98,20 +99,20 @@ Let's analyse the plugin output:
 
 ![state-IDs plugin ON][state-IDs ON]
 
-We can now get a clear picture of how HL parser is tokenizing the “`print("Hello!")`” line, step by step:
+We can now get a clear picture of how HL parser is tokenizing the "`print("Hello!")`" line, step by step:
 
 
 | token          | state ID        | parser state      |
 | :------------- | ---------:      | :---------------- |
-| “`print`”      | (__11__)        | Keyword token     |
-| “`(`”          | (__9__)         | Operator token    |
-| “`"`”          | (__1__)         | String token      |
-| “`Hello`”      | (__1__) (__1__) | String token      |
-| “`!`”          | (__1__) (__1__) | String token      |
-| “`"`”          | (__1__)         | String token      |
-| “`)`”          | (__9__)         | Operator token    |
+| "`print`"      | (__11__)        | Keyword token     |
+| "`(`"          | (__9__)         | Operator token    |
+| "`"`"          | (__1__)         | String token      |
+| "`Hello`"      | (__1__) (__1__) | String token      |
+| "`!`"          | (__1__) (__1__) | String token      |
+| "`"`"          | (__1__)         | String token      |
+| "`)`"          | (__9__)         | Operator token    |
 
-You'll' also notice that `syntaxUpdate()` is being called twice for tokens inside the string (ie, for “`Hello`”  and “`!`”). This means that for the current syntax definition the parser needs to undergo two state updates for evaluating those tokens — basically, one update to establish they are not sub-elements (eg: an escape sequence), and another to establish that the string state needs to carry on.
+You'll' also notice that `syntaxUpdate()` is being called twice for tokens inside the string (ie, for "`Hello`"  and "`!`"). This means that for the current syntax definition the parser needs to undergo two state updates for evaluating those tokens — basically, one update to establish they are not sub-elements (eg: an escape sequence), and another to establish that the string state needs to carry on.
 
 In complex language definitions, the parser might go through multiple updates to evaluate each token, depending on the token's context and the definitions provided by the syntax, but especially if there are custom rules hooked into `OnStateChange()` that force it to return with custom values (eg: `HL_REJECT`, `HL_STANDARD`, etc.).
 

@@ -4,26 +4,28 @@
 
 Notes on how to make Highlight CLI use custom lang defs, themes and plug-ins.
 
+
 -----
 
 **Table of Contents**
 
-<!-- #toc -->
+<!-- MarkdownTOC autolink="true" bracket="round" autoanchor="false" lowercase="only_ascii" uri_encoding="true" levels="1,2,3" -->
 
-  - [Introduction](#introduction)
-  - [Highlight’s Configuration-Search Paths List](#highlights-configuration-search-paths-list)
-      - [Linux and Mac](#linux-and-mac)
-      - [Windows](#windows)
-  - [Debugging The Configuration Paths](#debugging-the-configuration-paths)
-  - [Reference Links](#reference-links)
+- [Introduction](#introduction)
+- [Highlight’s Configuration-Search Paths List](#highlight%E2%80%99s-configuration-search-paths-list)
+    - [Linux and Mac](#linux-and-mac)
+    - [Windows](#windows)
+- [Debugging The Configuration Paths](#debugging-the-configuration-paths)
+- [Reference Links](#reference-links)
 
-<!-- /toc -->
+<!-- /MarkdownTOC -->
 
 -----
 
+
 # Introduction
 
-Sometime you might need Highlight to use language definitions and/or themes/plugins from some custom path, instead of Highlight’s default folder (ie: the `langDefs`, `themes` and `plugins` subfolders in the main installation folder) — or even a custom “`filetypes.conf`” file.
+Sometime you might need Highlight to use language definitions and/or themes/plugins from some custom path, instead of Highlight’s default folder (ie: the `langDefs`, `themes` and `plugins` subfolders in the main installation folder) — or even a custom "`filetypes.conf`" file.
 
 There are three different ways to achieve this:
 
@@ -39,11 +41,11 @@ Here you’ll find the list of folder paths in which Highlight looks for configu
 
 These folders are expected to mirror the folders structure found in Highlight’s setup folder — ie: to contain subfolder with the corresponding scripts:
 
-  - “`/langDefs/`”: `*.lang` files (language definitions)
-  - “`/themes/`”: `*.theme` files (themes)
-  - “`/plugins/`”: `*.lua` files (plug-ins)
+- "`/langDefs/`": `*.lang` files (language definitions)
+- "`/themes/`": `*.theme` files (themes)
+- "`/plugins/`": `*.lua` files (plug-ins)
 
-You can also place a custom “`filetypes.conf`” file in the root of these paths.
+You can also place a custom "`filetypes.conf`" file in the root of these paths.
 
 Whenever Highlight finds a configuration script matching the current requirements, it will load it from the currently searched path and stop looking. This means that you can override the required language definition but not the theme (or viceversa), as Highlight will search for each file separately (each time going again through all the folders in the search-path list).
 
@@ -55,7 +57,7 @@ Configuration scripts are searched in the following directories:
 2.  path of `HIGHLIGHT_DATADIR` env var
 3.  path of `--data-dir` option
 4.  `/usr/share/highlight/`
-5.  `/etc/highlight/` (location of “`filetypes.conf`”)
+5.  `/etc/highlight/` (location of "`filetypes.conf`")
 6.  current working directory (fallback)
 
 ## Windows
@@ -83,7 +85,7 @@ When in doubt (or, indeed, in trouble), remember that the `--print-config` optio
 
 # Reference Links
 
-  - [Highlight `README` file (latest)](https://github.com/andre-simon/highlight/blob/master/README):
-  - [Highlight v3.40 `README` file](https://github.com/andre-simon/highlight/blob/3.40/README):
-      - [`§ 3.8 CONFIG FILE SEARCH`](https://github.com/andre-simon/highlight/blob/3.40/README#L836)
-  - [`/src/core/datadir.cpp`](https://github.com/andre-simon/highlight/blob/master/src/core/datadir.cpp)
+- [Highlight `README` file (latest)](https://github.com/andre-simon/highlight/blob/master/README):
+- [Highlight v3.40 `README` file](https://github.com/andre-simon/highlight/blob/3.40/README):
+    - [`§ 3.8 CONFIG FILE SEARCH`](https://github.com/andre-simon/highlight/blob/3.40/README#L836)
+- [`/src/core/datadir.cpp`](https://github.com/andre-simon/highlight/blob/master/src/core/datadir.cpp)
