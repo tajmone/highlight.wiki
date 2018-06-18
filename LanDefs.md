@@ -1,4 +1,4 @@
-    Highlight v3.41
+    Highlight v3.43
 
 # Language Definitions References
 
@@ -15,6 +15,7 @@ Useful references for creating your own Highlight syntax definition files.
 - [Introduction](#introduction)
     - [Mandatory Elements](#mandatory-elements)
     - [Highlight Defaults](#highlight-defaults)
+    - [Regular Expressions](#regular-expressions)
 - [Syntax Elements](#syntax-elements)
     - [Keywords](#keywords)
     - [Comments](#comments)
@@ -33,6 +34,7 @@ Useful references for creating your own Highlight syntax definition files.
 - [Related Wiki Pages](#related-wiki-pages)
 - [External Links](#external-links)
     - [Highlight Documentation](#highlight-documentation)
+    - [Regular Expressions References](#regular-expressions-references)
     - [Programming Languages References](#programming-languages-references)
 
 <!-- /MarkdownTOC -->
@@ -67,6 +69,10 @@ Highlight provides a default definition to the following syntax elements:
 
 All other definition are empty/false by default.
 
+## Regular Expressions
+
+Creating a language definition requires knowledge of regular expressions (aka RegExs). Highlight uses [Boost]'s "[xpressive]" library for regular expressions. You can find links to RegEx resources in the _[Regular Expressions References]_ section.
+
 # Syntax Elements
 
 The full list of supported syntax elements, one by one, with their [official documentation description][README 3.2] followed by comments and examples.
@@ -99,6 +105,9 @@ Keywords = { Id, List|Regex, Group? }
          which should be returned as keyword (optional; if not set, the match
          with the highest group number is returned (counts from left to right))
 ```
+
+
+> __IMPORTANT__ — If you set [`IgnoreCase = true`][IgnoreCase], remember to keep all keywords in lowercase, otherwise they will never match a token. This is due to the fact that for case insensitive comparison, all parsed tokens are converted to lower case before trying to match them against the entries in the keywords lists.
 
 ## Comments
 
@@ -247,7 +256,7 @@ Identifiers:       String, Regular expression which defines identifiers
 
 The definition of `Identifiers` is the RegEx pattern used by the parser to identify eligible tokens to be evalued against `Keyword`s lists — ie: only tokens matching the `Identifiers` pattern are searched in these lists. It doesn't affect RegEx-defined `Keyword`s, though.
 
-This is an important point to grasp because `Keyword`s have a high priority over other element; therefore a too broad `Identifiers` pattern might prevent some tokens to be passed on to parsing of lower-priority elements (it seems that tokens matching as `Identifiers` are consumed even if they don't actaully match any kewyords).
+This is an important point to grasp because `Keyword`s have a high priority over other elements; therefore a too broad `Identifiers` pattern might prevent some tokens to be passed on to parsing of lower-priority elements (it seems that tokens matching as `Identifiers` are consumed even if they don't actaully match any kewyords).
 
 __HL Default Value__
 
@@ -279,6 +288,9 @@ EnableIndentation: Boolean, set true if syntax may be reformatted and indented
 IgnoreCase:        Boolean, set true if keyword case should be ignored
 ```
 
+This setting determines if source files should be treated cases-senstively or not.
+
+> __IMPORTANT__ — If you set `IgnoreCase = true`, remember to keep all keywords in lowercase, otherwise they will never match a token. This is due to the fact that for case insensitive comparison, all parsed tokens are converted to lower case before trying to match them against the entries in the keywords lists.
 
 # Related Wiki Pages
 
@@ -297,6 +309,11 @@ IgnoreCase:        Boolean, set true if keyword case should be ignored
     - "[3. SYNTAX CHUNK ELEMENTS][README_PLUGINS 3]"
         - [List of HL internal states variables][README_PLUGINS HL States]
 
+## Regular Expressions References
+
+- [Boost] » [xpressive] — the RegEx library used by Highlight.
+- [Regular-Expressions.info] — excellent reference and learning website on RegExs.
+
 ## Programming Languages References
 
 - [Syntax Across Languages] — by Pascal Rigaux «Pixel». A comprehensive comparative document listing the various syntax elements of numerous languages.
@@ -304,6 +321,16 @@ IgnoreCase:        Boolean, set true if keyword case should be ignored
     + [Strings » strings] — section on strings in various languages.
 - [Syntax Across Languages (sorted by languages)]
 
+
+<!-----------------------------------------------------------------------------
+                               REFERENCE LINKS                                
+------------------------------------------------------------------------------>
+
+[Boost]: https://www.boost.org/ "Visit Boost website"
+[xpressive]: https://www.boost.org/doc/libs/1_46_1/doc/html/xpressive/user_s_guide.html "Go to xpressive's online documentation"
+[Regular-Expressions.info]: https://www.regular-expressions.info/ "Visit Regular-Expressions.info"
+
+<!------------------------- Syntax Across Languages -------------------------->
 
 [Syntax Across Languages]: http://rigaux.org/language-study/syntax-across-languages.html "Visit the 'Syntax Across Languages' page"
 
@@ -313,7 +340,28 @@ IgnoreCase:        Boolean, set true if keyword case should be ignored
 
 [Syntax Across Languages (sorted by languages)]: http://rigaux.org/language-study/syntax-across-languages-per-language/ "Visit the 'Syntax Across Languages' page (sorted by languages version)"
 
+<!------------------------------ Highlight Docs ------------------------------>
 
+[README]: https://gitlab.com/saalen/highlight/blob/v3.43/README#L1 "Highlight v3.43 README"
+
+[README 3.2]: https://gitlab.com/saalen/highlight/blob/v3.43/README#L488 "Highlight v3.43 README » Section 3.2 LANGUAGE DEFINITIONS"
+
+[README HL States]: https://gitlab.com/saalen/highlight/blob/v3.43/README#L569 "Highlight v3.43 README » List of internal highlighting states variables"
+
+
+[README_PLUGINS]: https://gitlab.com/saalen/highlight/blob/v3.43/README_PLUGINS#L1 "Highlight v3.43 README_PLUGINS"
+
+[README_PLUGINS 3]: https://gitlab.com/saalen/highlight/blob/v3.43/README_PLUGINS#L70 "Highlight v3.43 README_PLUGINS » 3. SYNTAX CHUNK ELEMENTS"
+
+[README_PLUGINS HL States]: https://gitlab.com/saalen/highlight/blob/v3.43/README_PLUGINS#L95 "Highlight v3.43 README_PLUGINS » List of internal highlighting states variables"
+
+<!--------------------------------- WikiPedia -------------------------------->
+
+[Wikipedia: Escape sequences in C]: https://en.wikipedia.org/wiki/Escape_sequences_in_C "Wikipedia: Escape sequences in C"
+
+[Wikipedia: String interpolation]: https://en.wikipedia.org/wiki/String_interpolation "Wikipedia: String interpolation"
+
+<!-------------------------------- Wiki Pages -------------------------------->
 
 [LangDefs-Debugging]: ./LangDefs-Debugging "See Wiki page 'Debugging Language Definitions'"
 
@@ -321,35 +369,22 @@ IgnoreCase:        Boolean, set true if keyword case should be ignored
 
 [Parser-States]: ./Parser-States "See Wiki page 'Parser-States' for insights into Highlight's parser workflow"
 
-[README]: https://github.com/andre-simon/highlight/blob/3.41/README "Highlight v3.41 README"
-
-[README 3.2]: https://github.com/andre-simon/highlight/blob/3.41/README#L488 "Highlight v3.41 README » Section 3.2 LANGUAGE DEFINITIONS"
-
-[README HL States]: https://github.com/andre-simon/highlight/blob/3.41/README#L569 "Highlight v3.41 README » List of internal highlighting states variables"
-
-
-[README_PLUGINS]: https://github.com/andre-simon/highlight/blob/3.41/README_PLUGINS "Highlight v3.41 README_PLUGINS"
-
-[README_PLUGINS 3]: https://github.com/andre-simon/highlight/blob/3.41/README_PLUGINS#L70 "Highlight v3.41 README_PLUGINS » 3. SYNTAX CHUNK ELEMENTS"
-
-[README_PLUGINS HL States]: https://github.com/andre-simon/highlight/blob/3.41/README_PLUGINS#L95 "Highlight v3.41 README_PLUGINS » List of internal highlighting states variables"
-
-[Wikipedia: Escape sequences in C]: https://en.wikipedia.org/wiki/Escape_sequences_in_C "Wikipedia: Escape sequences in C"
-
-[Wikipedia: String interpolation]: https://en.wikipedia.org/wiki/String_interpolation "Wikipedia: String interpolation"
+<!------------------------- Wiki Page Cross Reference ------------------------>
 
 [Comments]: #comments
 [Description]: #description
 [Digits]: #digits
 [EnableIndentation]: #enableindentation
+[Escape]: #escape "Strings { Escape? }"
 [Identifiers]: #identifiers
 [IgnoreCase]: #ignorecase
+[Interpolation]: #interpolation "Strings { Interpolation? }"
 [Keywords]: #keywords
 [NestedSections]: #nestedsections
 [Operators]: #operators
 [PreProcessor]: #preprocessor
-[Strings]: #strings
-[Escape]: #escape "Strings { Escape? }"
-[Interpolation]: #interpolation "Strings { Interpolation? }"
 [RawPrefix]: #rawprefix "Strings { RawPrefix? }"
+[Strings]: #strings
+
+[Regular Expressions References]: #regular-expressions-references "Jump to the External Links section on RegExs References"
 
