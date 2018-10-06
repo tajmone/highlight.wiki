@@ -26,7 +26,7 @@ The solution proposed here relies on three tools to achieve integration of Highl
 
 1. Pandoc
 2. PP (a generic pandoc preprocessor)
-3. The `Highlight.pp` macros files found in Highlight’s [`/examples/padoc/`](https://github.com/andre-simon/highlight/tree/master/examples/pandoc) folder
+3. The `Highlight.pp` macros files found in Highlight’s [`/extras/padoc/`][extras pandoc] folder
 
 ## Pandoc
 
@@ -56,7 +56,7 @@ Since one of PP’s goals was to introduce literate programming functionality to
 
 ## Highlight Macros
 
-- [`/examples/pandoc/Highlight.pp`](https://github.com/andre-simon/highlight/blob/master/examples/pandoc/Highlight.pp)
+- [`/extras/pandoc/Highlight.pp`][Highlight.pp]
 
 The file "`Highlight.pp`" from the examples folder contains the macros for integrating Highlight in pandoc workflow. It was taken from the "**Pandoc Goodies**" project, this file being one of the various macros modules that make up the *PP-Macros Library* subproject hosted therein:
 
@@ -66,13 +66,32 @@ If you intend using Highlight pp-macros, you are strongly adviced to check regul
 
 - [`/pp/macros/Highlight.pp`](https://github.com/tajmone/pandoc-goodies/blob/master/pp/macros/Highlight.pp) — at "Pandoc Goodies" project
 
-The macros in the `/examples/pandoc/` folder are intended mainly as a starting example of how to integrate Highlight into pandoc workflow, and they may not reflect the latest release of the macros found on the Pandoc Goodies project.
+The macros in the `/extras/pandoc/` folder are intended mainly as a starting example of how to integrate Highlight into pandoc workflow, and they may not reflect the latest release of the macros found on the Pandoc Goodies project.
 
 # Further Reading and Live Examples
 
-- Highlight `/examples/pandoc/`:
-    + [Using Highlight With Pandoc](http://htmlpreview.github.io/?https://github.com/andre-simon/highlight/blob/master/examples/pandoc/README.html) — Live HTML preview
-    + [`example.html`](http://htmlpreview.github.io/?https://github.com/andre-simon/highlight/blob/master/examples/pandoc/example.html) — Live HTML preview
+- Highlight [`/extras/pandoc/`][extras pandoc]:
+    + [Using Highlight With Pandoc] — Live HTML preview
+    + [`example.html`][example.html] — Live HTML preview
 - "**Pandoc Goodies**" project:
     - [PP Macros Introduction](https://github.com/tajmone/pandoc-goodies/blob/master/pp/README.md)
     - [Highlight PP-Macros Test](http://htmlpreview.github.io/?https://github.com/tajmone/pandoc-goodies/blob/master/pp/test/Highlight.html) — Live HTML preview
+
+
+<!-----------------------------------------------------------------------------
+                               REFERENCE LINKS                                
+------------------------------------------------------------------------------>
+
+[Highlight.pp]: https://gitlab.com/saalen/highlight/blob/master/extras/pandoc/Highlight.pp
+
+<!--------------------------- Highlight Folders ------------------------------>
+
+[extras pandoc]: https://gitlab.com/saalen/highlight/tree/master/extras/pandoc/
+
+<!---------------------------- HTML Live Previews ---------------------------->
+
+[Using Highlight With Pandoc]: http://htmlpreview.github.io/?https://github.com/andre-simon/highlight/blob/master/extras/pandoc/README.html
+
+[example.html]: http://htmlpreview.github.io/?https://github.com/tajmone/highlight/blob/master/extras/pandoc/example.html
+
+<!-- EOF -->

@@ -85,7 +85,24 @@ When in doubt (or, indeed, in trouble), remember that the `--print-config` optio
 
 # Reference Links
 
-- [Highlight `README` file (latest)](https://github.com/andre-simon/highlight/blob/master/README):
-- [Highlight v3.40 `README` file](https://github.com/andre-simon/highlight/blob/3.40/README):
-    - [`§ 3.8 CONFIG FILE SEARCH`](https://github.com/andre-simon/highlight/blob/3.40/README#L836)
-- [`/src/core/datadir.cpp`](https://github.com/andre-simon/highlight/blob/master/src/core/datadir.cpp)
+- [Highlight `README` file][README] (my GitHub fork):
+    - [`§ 3.8 CONFIG FILE SEARCH`][README 3.8]
+- [`/src/core/datadir.cpp`][datadir.cpp]
+
+
+
+<!-----------------------------------------------------------------------------
+                               REFERENCE LINKS                                
+------------------------------------------------------------------------------>
+
+<!------------------------- Highlight Documentation -------------------------->
+
+[README]: https://github.com/tajmone/highlight/blob/master/README.adoc "View Highlight README on my GitHub fork"
+[README 3.8]: https://github.com/tajmone/highlight/blob/master/README.adoc#config-file-search "Highlight README § 3.8 CONFIG FILE SEARCH"
+
+<!------------------------- Highlight Source Files --------------------------->
+
+[datadir.cpp]: https://gitlab.com/saalen/highlight/blob/master/src/core/datadir.cpp
+
+
+<!-- EOF -->

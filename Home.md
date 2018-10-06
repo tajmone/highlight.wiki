@@ -1,4 +1,4 @@
-    Highlight v3.41
+    Highlight v3.45
 
 # Highlight Wiki Home
 

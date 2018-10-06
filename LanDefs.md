@@ -1,4 +1,4 @@
-    Highlight v3.43
+    Highlight v3.45
 
 # Language Definitions References
 
@@ -302,12 +302,11 @@ This setting determines if source files should be treated cases-senstively or no
 
 ## Highlight Documentation
 
-- [`README`][README] (HL v3.41):
+- [`README`][README]:
     - "[3.2 LANGUAGE DEFINITIONS][README 3.2]"
         - [List of HL internal states variables][README HL States]
-- [`README_PLUGINS`][README_PLUGINS] (HL v3.41):
+- [`README_PLUGINS`][README_PLUGINS]:
     - "[3. SYNTAX CHUNK ELEMENTS][README_PLUGINS 3]"
-        - [List of HL internal states variables][README_PLUGINS HL States]
 
 ## Regular Expressions References
 
@@ -340,20 +339,20 @@ This setting determines if source files should be treated cases-senstively or no
 
 [Syntax Across Languages (sorted by languages)]: http://rigaux.org/language-study/syntax-across-languages-per-language/ "Visit the 'Syntax Across Languages' page (sorted by languages version)"
 
-<!------------------------------ Highlight Docs ------------------------------>
+<!------------------------- Highlight Documentation -------------------------->
 
-[README]: https://gitlab.com/saalen/highlight/blob/v3.43/README#L1 "Highlight v3.43 README"
+[README]: https://github.com/tajmone/highlight/blob/master/README.adoc "View Highlight README on my GitHub fork"
 
-[README 3.2]: https://gitlab.com/saalen/highlight/blob/v3.43/README#L488 "Highlight v3.43 README » Section 3.2 LANGUAGE DEFINITIONS"
+[README 3.2]: https://github.com/tajmone/highlight/blob/master/README.adoc#language-definitions "Highlight README » Section 3.2 LANGUAGE DEFINITIONS"
 
-[README HL States]: https://gitlab.com/saalen/highlight/blob/v3.43/README#L569 "Highlight v3.43 README » List of internal highlighting states variables"
+[README HL States]: https://github.com/tajmone/highlight/blob/master/README.adoc#global-variables "Highlight README » List of internal highlighting states variables"
 
+<!-- README_PLUGINS -->
 
-[README_PLUGINS]: https://gitlab.com/saalen/highlight/blob/v3.43/README_PLUGINS#L1 "Highlight v3.43 README_PLUGINS"
+[README_PLUGINS]: https://github.com/tajmone/highlight/blob/master/README_PLUGINS.adoc "Highlight README_PLUGINS"
 
-[README_PLUGINS 3]: https://gitlab.com/saalen/highlight/blob/v3.43/README_PLUGINS#L70 "Highlight v3.43 README_PLUGINS » 3. SYNTAX CHUNK ELEMENTS"
+[README_PLUGINS 3]: https://github.com/tajmone/highlight/blob/master/README_PLUGINS.adoc#syntax-chunk-elements "Highlight README_PLUGINS » 3. SYNTAX CHUNK ELEMENTS"
 
-[README_PLUGINS HL States]: https://gitlab.com/saalen/highlight/blob/v3.43/README_PLUGINS#L95 "Highlight v3.43 README_PLUGINS » List of internal highlighting states variables"
 
 <!--------------------------------- WikiPedia -------------------------------->
 
@@ -388,3 +387,4 @@ This setting determines if source files should be treated cases-senstively or no
 
 [Regular Expressions References]: #regular-expressions-references "Jump to the External Links section on RegExs References"
 
+<!-- EOF -->

@@ -126,8 +126,7 @@ Playing around with the [state-IDs plugin] and following the parser's syntax upd
 [Parser-States]: ./Parser-States "See Wiki page 'Parser-States' for insights into Highlight's parser workflow"
 
 
-
-[state-IDs plugin]: https://github.com/andre-simon/highlight/blob/master/plugins/token_add_state_ids.lua "View source of 'token_add_state_ids.lua' plugin"
+[state-IDs plugin]: https://gitlab.com/saalen/highlight/blob/master/plugins/token_add_state_ids.lua "View source of 'token_add_state_ids.lua' plugin"
 
 [state-IDs OFF]: ./StatesIDs-plugin-Example_OFF.png "Example of State IDs plugin usage in Highlight GUI (plugin disabled)"
 [state-IDs ON]: ./StatesIDs-plugin-Example_ON.png "Example of State IDs plugin usage in Highlight GUI (plugin enabled)"
