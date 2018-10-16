@@ -295,8 +295,9 @@ This setting determines if source files should be treated cases-senstively or no
 # Related Wiki Pages
 
 - [Debugging Language Definitions][LangDefs-Debugging]
-- [Lua-Basics][Lua-Basics]
-- [Parser-States][Parser-States]
+- [Testing Language Definitions][LangDefs-Testing]
+- [Lua Basics][Lua-Basics]
+- [Parser States][Parser-States]
 
 # External Links
 
@@ -363,6 +364,7 @@ This setting determines if source files should be treated cases-senstively or no
 <!-------------------------------- Wiki Pages -------------------------------->
 
 [LangDefs-Debugging]: ./LangDefs-Debugging "See Wiki page 'Debugging Language Definitions'"
+[LangDefs-Testing]: ./LangDefs-Testing "See Wiki page 'Testing Language Definitions'"
 
 [Lua-Basics]: ./Lua-Basics "See Wiki page 'Lua Basics'"
 
