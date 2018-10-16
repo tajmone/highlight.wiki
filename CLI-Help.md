@@ -1,4 +1,4 @@
-    Highlight v3.41
+    Highlight v3.47
 
 # Command Line Help
 
@@ -49,17 +49,21 @@ Output formatting options:
                                   use a plug-in file instead
  -f, --fragment                 omit document header and footer
  -F, --reformat=<style>         reformats and indents output in given style
-                                  <style> = [allman, banner, gnu,
-                                  horstmann, java, kr, linux, mozilla, otbs, vtk,
-                                  stroustrup, whitesmith, google, pico, lisp]
+                                  <style> = [allman, gnu, google, horstmann,
+                                  java, kr, linux, lisp, mozilla, otbs, pico,
+                                  vtk, ratliff, stroustrup, webkit, whitesmith, user]
+                                  The user style does not apply a predefined scheme.
+                                  Use --reformat-option to define the reformatting.
+     --reformat-option=<opt>    apply an astyle cmd line option (assumes -F)
  -I, --include-style            include style definition in output file
  -J, --line-length=<num>        line length before wrapping (see -V, -W)
  -j, --line-number-length=<num> line number width incl. left padding (default: 5)
+     --line-range=<start-end>   output only lines from number <start> to <end>
  -k, --font=<font>              set font (specific to output format)
  -K, --font-size=<num?>         set font size (specific to output format)
  -l, --line-numbers             print line numbers in output file
  -m, --line-number-start=<cnt>  start line numbering with cnt (assumes -l)
- -s, --style=<style>            set colour style (theme)
+ -s, --style=<style>            set colour style (theme). See  --base16
  -t, --replace-tabs=<num>       replace tabs by <num> spaces
  -T, --doc-title=<title>        document title
  -u, --encoding=<enc>           set output encoding which matches input file
@@ -70,6 +74,7 @@ Output formatting options:
      --wrap-no-numbers          omit line numbers of wrapped lines
                                   (assumes -l)
  -z, --zeroes                   pad line numbers with 0's
+     --base16                   use a theme of the Base16 collection
      --delim-cr                 set CR as end-of-line delimiter (MacOS 9)
      --keep-injections          output plug-in injections in spite of -f
      --kw-case=<case>           change case of case insensitive keywords
@@ -114,6 +119,11 @@ SVG output options:
      --width                    set image width (see --height)
 
 
+Terminal escape output options (xterm256 or truecolor):
+
+     --canvas[=width]           set background colour padding (default: 80)
+
+
 GNU source-highlight compatibility options:
 
      --doc                      create stand alone document
@@ -131,12 +141,14 @@ GNU source-highlight compatibility options:
 
 
 If no in- or output files are specified, stdin and stdout will be used.
-HTML will be generated unless an other output format is given. Style definitions
-are stored in highlight.css (HTML, XHTML, SVG) or highlight.sty (LaTeX, TeX)
-if neither -c nor -I is given.
+Since version 3.44, reading from stdin can also be triggered by the '-' option.
+Default output format: xterm256 or truecolor if appropriate, HTML otherwise.
+Style definitions are stored in highlight.css (HTML, XHTML, SVG) or
+highlight.sty (LaTeX, TeX) if neither -c nor -I is given.
 Reformatting code (-F) will only work with C, C++, C# and Java input files.
 Wrapping lines with -V or -W will cause faulty highlighting of long single
-line comments and directives. Use with caution.
+line comments and directives. Using line-range might interfere with multi
+line syntax elements. Use with caution.
 
 Run highlight --list-scripts=langs to see all supported syntax types.
 
@@ -144,3 +156,32 @@ Refer to README files how to apply plug-ins to customize the output.
 
 Updates and information: http://www.andre-simon.de/
 ```
+
+
+# Highlight Version Info
+
+And here’s the text output of the `highlight --version` command:
+
+
+```
+highlight version 3.47
+Copyright (C) 2002-2018 Andre Simon <andre.simon1 at gmx.de>
+
+Argparser class
+Copyright (C) 2006-2008 Antonio Diaz Diaz <ant_diaz at teleline.es>
+
+Artistic Style Classes (3.1)
+Copyright (C) 2006-2018 by Jim Pattee <jimp03 at email.com>
+Copyright (C) 1998-2002 by Tal Davidson
+
+Diluculum Lua wrapper (1.0)
+Copyright (C) 2005-2013 by Leandro Motta Barros
+
+xterm 256 color matching functions
+Copyright (C) 2006 Wolfgang Frisch <wf at frexx.de>
+
+This software is released under the terms of the GNU General Public License.
+For more information about these matters, see the file named COPYING.
+```
+
+<!-- EOF -->
