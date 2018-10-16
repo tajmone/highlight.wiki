@@ -31,7 +31,7 @@ If you're an experience Highlight user, consider helping the project by submitti
 
 # Editing The Wiki
 
-This Wiki is public and open to contributions: you can [edit pages and create new ones directly from your browser], or you can [clone the Wiki to your local machine] and edit it just like any other Git repository.
+This Wiki is public and open to contributions, you can [edit pages and create new ones directly from your browser].
 
 # A Few Guidelines
 
@@ -92,13 +92,11 @@ Tristano Ajmone
 
 [upstream Highlight repository]: https://gitlab.com/saalen/highlight "Visit Highlight’s source repository on GitLab"
 
-
-
-[edit pages and create new ones directly from your browser]: https://help.github.com/articles/adding-wiki-pages-via-the-online-interface/ "See GitHub Help article on how edit Wiki pages from your browser"
-
-[clone the Wiki to your local machine]: https://help.github.com/articles/adding-and-editing-wiki-pages-locally/ "See GitHub Help article on how to clone Wikis locally"
+[edit pages and create new ones directly from your browser]: https://docs.gitlab.com/ce/user/project/wiki/#creating-a-new-wiki-page/ "See GitLab documentation on how create and edit Wiki pages from your browser"
 
 
 [Sublime Text 3]: https://www.sublimetext.com/ "Visit Sublime Text website"
 
 [MarkdownTOC]: https://packagecontrol.io/packages/MarkdownTOC "View MarkdownTOC page at PackageControl.io"
+
+<!-- EOF -->

@@ -1,8 +1,8 @@
-    Highlight v3.45
+    Highlight v3.47
 
 # Highlight Wiki Home
 
-Welcome to Tristano's Wiki for __[Highlight]__, the cross-platform syntax highlighter by André Simon.
+Welcome to the Wiki of __[Highlight]__, the cross-platform syntax highlighter by André Simon.
 
 -----
 
@@ -22,7 +22,9 @@ Welcome to Tristano's Wiki for __[Highlight]__, the cross-platform syntax highli
 
 # About This Wiki
 
-This my personal Wiki where I collect my working notes, tutorials and tips-&-tricks on Highlight usage. It's not to be confused with [Highlight's official documentation](#external-links). The material I've gathered here should be considered complementary to the offical documentation; and since it reflects my particular needs and uses of Highlight, it might cover certain Highlight features more in depth, and overlook others.
+This Wiki started off as a personal project on [Tristano's fork of Highlight], as a place to collect working notes, tutorials and tips-&-tricks on Highlight usage. It's now been integrated into Highlight's upstream repository, while the original Wiki is currently kept as a mirror, for the time being.
+
+The material presented here should be considered complementary to the offical documentation, which remains the main reference for Highlight usage. Since these pages reflect the particular Highlight use and needs of their write, they might cover certain Highlight features more in depth, and overlook others.
 
 If you find the contents of this Wiki useful, feel free to reuse them.
 
@@ -32,7 +34,7 @@ Original material from Highlight's official Wiki (no longer online) and document
 
 # Contributing
 
-Needlsess to say, this Wiki is open to users' contributions.
+Needlsess to say, this Wiki is open to users' contributions (see [Contributing] page).
 
 By contributing contents to this Wiki you shall implicitly accept that others might reuse these contents in other projects without restrictions.
 
@@ -49,3 +51,11 @@ By contributing contents to this Wiki you shall implicitly accept that others mi
 
 [Highlight]: http://www.andre-simon.de/doku/highlight/en/highlight.php "Visit Highlight’s homepage at www.andre-simon.de"
 [HL GitLab]: https://gitlab.com/saalen/highlight "Visit Highlight’s source repository on GitLab"
+
+[Tristano's fork of Highlight]: https://github.com/tajmone/highlight/wiki
+
+<!-------------------------------- Wiki Pages -------------------------------->
+
+[Contributing]: ./Contributing "See Wiki page 'Contributing'"
+
+<!-- EOF -->
