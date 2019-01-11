@@ -1,6 +1,6 @@
     Highlight v3.41
 
-# Debugging Language Definitions
+# Debugging Languages Definitions
 
 Useful references on how to debug syntax definition files to pinpoint issue.
 
@@ -130,7 +130,7 @@ Playing around with the [state-IDs plugin] and following the parser's syntax upd
 
 <!-------------------------------- Wiki Pages -------------------------------->
 
-[Parser-States]: ./Parser-States "See Wiki page 'Parser-States' for insights into Highlight's parser workflow"
+[Parser-States]: ./Parser-States "See Wiki page 'Parser Workflow' for insights into Highlight's parser workflow"
 [LangDefs-Testing]: ./LangDefs-Testing "See Wiki page 'Testing Language Definitions'"
 
 <!--------------------------------- plugins ---------------------------------->
