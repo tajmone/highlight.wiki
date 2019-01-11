@@ -1,4 +1,4 @@
-    Highlight v3.47
+    Highlight v3.48
 
 Highlight v3.45 introduced a new feature (experimental) that allows to test if a source file is being syntax highlighted as expected.
 
@@ -43,10 +43,11 @@ For more details, refer to the _Highlight Testcases Manual_ that ships with High
 
 # Syntax Tests Examples
 
-For syntax tests examples, see the new repository dedicated to Highlight language tests (WIP):
+For some syntax tests examples, have a look at the new project dedicated to Highlight language tests (WIP):
 
 - https://gitlab.com/tajmone/highlight-test-suite
 
+The ultimate goal of the project is to gather under the same roof syntax tests for all the languages that ship with Highlight. Syntax developers can fork the project and use branches to test their changes to current langDefs or their new language definitions, before submitting them to the Highlight project. A test suite provides a solid starting point to ensure that changes to a syntax definition don't have unexpected side effects.
 
 <!-----------------------------------------------------------------------------
                                REFERENCE LINKS                                
