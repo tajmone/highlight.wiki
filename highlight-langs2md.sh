@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# "highlight-langs2md.sh" v1.0.0 | 2019/01/12 | by Tristano Ajmone | MIT License
+# "highlight-langs2md.sh" v1.0.1 | 2019/01/12 | by Tristano Ajmone | MIT License
 # ******************************************************************************
 # *                                                                            *
 # *                    Highlight Languages 2 Markdown Page                     *
@@ -14,7 +14,7 @@
 # languages by the latest Highlight version:
 # 
 #   https://gitlab.com/saalen/highlight/wiki/Languages-List
-#   https://github.com/tajmone/highlight/wiki/Languages-List
+#   https://gitlab.com/saalen/highlight/wikis/Languages-List
 # 
 # You're free to adapt this script to your own needs, but please do honour its
 # license terms and duely credit me!
@@ -81,7 +81,7 @@ cat << EOF >> $OUT_FILE
 
 --------------
 
-[script]: https://gitlab.com/saalen/highlight/wiki/highlight-langs2md.sh "View script source"
+[script]: https://gitlab.com/saalen/highlight/wikis/highlight-langs2md.sh "View script source"
 
 EOF
 

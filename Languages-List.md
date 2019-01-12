@@ -249,5 +249,5 @@ Packaged language definitions, obtained via `highlight --list-langs`
 
 --------------
 
-[script]: https://gitlab.com/saalen/highlight/wiki/highlight-langs2md.sh "View script source"
+[script]: https://gitlab.com/saalen/highlight/wikis/highlight-langs2md.sh "View script source"
 
