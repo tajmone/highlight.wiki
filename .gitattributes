@@ -31,6 +31,20 @@
 COPYING      text
 LICENSE      text
 
+# ----------
+# Exceptions
+# ----------
+# auto-generated files:
+Languages-List.md   text eol=lf
+
+## =============
+## Shell scripts
+## =============
+*.bat      text eol=crlf
+*.com      text eol=crlf
+*.sh       text eol=lf
+*.ps1      text eol=crlf
+
 ## ============
 ## CONFIG FILES
 ## ============
