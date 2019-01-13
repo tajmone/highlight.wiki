@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# "highlight-langs2md.sh" v1.0.1 | 2019/01/12 | by Tristano Ajmone | MIT License
+# "highlight-langs2md.sh" v1.0.3 | 2019/01/13 | by Tristano Ajmone | MIT License
 # ******************************************************************************
 # *                                                                            *
 # *                    Highlight Languages 2 Markdown Page                     *
@@ -65,8 +65,8 @@ EOF
 # Write Document Chunk #2 -- Langs List
 # =====================================
 highlight --list-langs |\
-	grep -x -E '^(.*?)( +: )(.*?)$' |\
-	sed -E 's/^(.*\S) +: (\w+)(( +\()(.*?)( +\)))?/| \1 | [`\2.lang`](https:\/\/gitlab.com\/saalen\/highlight\/tree\/master\/langDefs\/\2.lang "View source file") | \5 |/g' |\
+    grep -x -E '^(.*?)( *: )(.*?)$' |\
+    sed -E 's/^(.*?): *(\w+)(( +\()(.*?)( +\)))?/| \1 | [`\2.lang`](https:\/\/gitlab.com\/saalen\/highlight\/tree\/master\/langDefs\/\2.lang "View source file") | \5 |/g' |\
 	sort -\
 	>> $OUT_FILE
 # =================================
