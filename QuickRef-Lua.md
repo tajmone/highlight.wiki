@@ -1,24 +1,28 @@
-    Highlight v3.40 | Lua 5.3
+    Highlight v3.49 | Lua 5.3
 
 # Lua 5.3 Quick References
 
 Quick references to Lua scripting for Highlight’s lang, theme and plugin files.
 
+
 -----
 
 **Table of Contents**
 
-<!-- #toc -->
+<!-- MarkdownTOC autolink="true" bracket="round" autoanchor="false" lowercase="only_ascii" uri_encoding="true" levels="1,2,3" -->
 
-  - [Lua Scripting](#lua-scripting)
-  - [External Links](#external-links)
-      - [Lua References](#lua-references)
-      - [Books on Lua](#books-on-lua)
-      - [Lua Tutorials](#lua-tutorials)
+- [Lua Scripting](#lua-scripting)
+- [External Links](#external-links)
+    - [Lua References](#lua-references)
+    - [Books on Lua](#books-on-lua)
+    - [Lua Tutorials](#lua-tutorials)
+    - [Lua Editors and IDEs](#lua-editors-and-ides)
+- [Related Wiki Pages](#related-wiki-pages)
 
-<!-- /toc -->
+<!-- /MarkdownTOC -->
 
 -----
+
 
 # Lua Scripting
 
@@ -33,9 +37,10 @@ Language definition files (`*.lang`) and themes (`*.theme`) are just Lua files w
 ## Lua References
 
 - [Lua.org](https://www.lua.org/)
-- [Lua 5.3 Reference Manual](https://www.lua.org/manual/5.3/)
+- [Lua 5.3 Reference Manual]
 - [Lua-Users.org](http://lua-users.org/)
 - [Lua at Wikipedia](https://en.wikipedia.org/wiki/Lua_\(programming_language\))
+
 
 ## Books on Lua
 
@@ -49,7 +54,37 @@ For a comprehensive list of book on Lua, visit:
 
 - [Lua-Users Wiki » Lua Books](http://lua-users.org/wiki/LuaBooks)
 
+
 ## Lua Tutorials
 
 - [Lua-Users Wiki](http://lua-users.org/wiki/):
     + [Strings Tutorial](http://lua-users.org/wiki/StringsTutorial)
+
+
+## Lua Editors and IDEs
+
+- [Lua IDEs] — at lua-users.org Wiki
+- [Lua Editor Support] — at lua-users.org Wiki
+
+
+# Related Wiki Pages
+
+- [Lua Basics][Lua-Basics]
+
+
+<!-----------------------------------------------------------------------------
+                               REFERENCE LINKS                                
+------------------------------------------------------------------------------>
+
+[Lua 5.3 Reference Manual]: https://www.lua.org/manual/5.3/manual.html "Lua 5.3 Reference Manual"
+[Lua at Wikipedia]: https://en.wikipedia.org/wiki/Lua_\(programming_language\) "See Wikipedia page on Lua"
+[Lua Editor Support]: http://lua-users.org/wiki/LuaEditorSupport "Visit the 'Lua Editor Support' page at lua-users.org Wiki"
+[Lua IDEs]: http://lua-users.org/wiki/LuaIntegratedDevelopmentEnvironments "Visit the 'Lua IDEs' page at lua-users.org Wiki"
+[Lua-Users.org]: http://lua-users.org/ "Visit Lua-Users.org"
+[Lua.org]: https://www.lua.org/ "Visit Lua.org"
+
+<!-------------------------------- Wiki Pages -------------------------------->
+
+[Lua-Basics]: ./Lua-Basics "See Wiki page 'Lua Basics'"
+
+<!-- EOF -->
