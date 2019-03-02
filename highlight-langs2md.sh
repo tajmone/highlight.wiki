@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# "highlight-langs2md.sh" v1.0.3 | 2019/01/13 | by Tristano Ajmone | MIT License
+# "highlight-langs2md.sh" v1.0.4 | 2019/03/02 | by Tristano Ajmone | MIT License
 # ******************************************************************************
 # *                                                                            *
 # *                    Highlight Languages 2 Markdown Page                     *
@@ -84,6 +84,12 @@ cat << EOF >> $OUT_FILE
 [script]: https://gitlab.com/saalen/highlight/wikis/highlight-langs2md.sh "View script source"
 
 EOF
+# ============================
+# Normalize all EOL to Unix LF
+# ============================
+# This is required under Windows, for the output of Highlight will produce CRLF
+# end-of-lines under Git Bash.
+dos2unix $OUT_FILE
 
 # ------------------------------------------------------------------------------
 # MIT License

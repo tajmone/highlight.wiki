@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# "highlight-help2md.sh"  v1.0.0 | 2019/03/02 | by Tristano Ajmone | MIT License
+# "highlight-help2md.sh"  v1.1.0 | 2019/03/02 | by Tristano Ajmone | MIT License
 # ******************************************************************************
 # *                                                                            *
 # *                    Highlight Languages 2 Markdown Page                     *
@@ -47,9 +47,26 @@ cat << EOF > $OUT_FILE
     overwritten by automated scripted updates!
     =============================================-->
 
+For a quick-reference, this page reproduces all the Help texts available via Highlight command line tool.
+
+-----
+
+**Table of Contents**
+
+- [Command Line Help](#command-line-help)
+- [Topic-Specific Help](#topic-specific-help)
+    - [Syntax Help](#syntax-help)
+    - [Themes Help](#themes-help)
+    - [Plugins Help](#plugins-help)
+    - [Config Help](#config-help)
+    - [Tests Help](#tests-help)
+- [Highlight Version Info](#highlight-version-info)
+
+-----
+
 # Command Line Help
 
-For a quick-reference, here’s the text output of the \`highlight --help\` command:
+Here’s the text output of the \`highlight --help\` command:
 
 \`\`\`
 EOF
@@ -57,23 +74,89 @@ EOF
 # Write Document Chunk #2 -- CLI Help
 # ===================================
 highlight --help >> $OUT_FILE
+# ===========================================
+# Write Document Chunk #3 -- CLI Help: Syntax
+# ===========================================
+cat << "EOF" >> $OUT_FILE
+```
+# Topic-Specific Help
+
+Highlight v3.49 introduced topic-specific help via the `--help=<topic>` option, where `<topic>` can be one of following: `syntax`, `theme`, `plugin`, `config` or `test`.
+
+## Syntax Help
+
+Here’s the text output of the `highlight --help=syntax` command:
+
+```
+EOF
+highlight --help=syntax >> $OUT_FILE
 # ==========================================
-# Write Document Chunk #3 -- HL Version Info
+# Write Document Chunk #4 -- CLI Help: Theme
 # ==========================================
 cat << "EOF" >> $OUT_FILE
 ```
 
+## Themes Help
+
+Here’s the text output of the `highlight --help=theme` command:
+
+```
+EOF
+highlight --help=theme >> $OUT_FILE
+# ===========================================
+# Write Document Chunk #5 -- CLI Help: Plugin
+# ===========================================
+cat << "EOF" >> $OUT_FILE
+```
+
+## Plugins Help
+
+Here’s the text output of the `highlight --help=plugin` command:
+
+```
+EOF
+highlight --help=plugin >> $OUT_FILE
+# ===========================================
+# Write Document Chunk #6 -- CLI Help: Config
+# ===========================================
+cat << "EOF" >> $OUT_FILE
+```
+
+## Config Help
+
+Here’s the text output of the `highlight --help=config` command:
+
+```
+EOF
+highlight --help=config >> $OUT_FILE
+# =========================================
+# Write Document Chunk #7 -- CLI Help: Test
+# =========================================
+cat << "EOF" >> $OUT_FILE
+```
+
+## Tests Help
+
+Here’s the text output of the `highlight --help=test` command:
+
+```
+EOF
+highlight --help=test >> $OUT_FILE
+# ==========================================
+# Write Document Chunk #8 -- HL Version Info
+# ==========================================
+cat << "EOF" >> $OUT_FILE
+```
 
 # Highlight Version Info
 
 And here’s the text output of the `highlight --version` command:
 
-
 ```
 EOF
 highlight --version >> $OUT_FILE
 # =================================
-# Write Document Chunk #4 -- Footer
+# Write Document Chunk #9 -- Footer
 # =================================
 cat << "EOF" >> $OUT_FILE
 ```
@@ -88,7 +171,12 @@ cat << "EOF" >> $OUT_FILE
 [script]: https://gitlab.com/saalen/highlight/wikis/highlight-help2md.sh "View script source"
 
 EOF
-
+# ============================
+# Normalize all EOL to Unix LF
+# ============================
+# This is required under Windows, for the output of Highlight will produce CRLF
+# end-of-lines under Git Bash.
+dos2unix $OUT_FILE
 # ------------------------------------------------------------------------------
 # MIT License
 # 

@@ -7,9 +7,26 @@
     overwritten by automated scripted updates!
     =============================================-->
 
+For a quick-reference, this page reproduces all the Help texts available via Highlight command line tool.
+
+-----
+
+**Table of Contents**
+
+- [Command Line Help](#command-line-help)
+- [Topic-Specific Help](#topic-specific-help)
+    - [Syntax Help](#syntax-help)
+    - [Themes Help](#themes-help)
+    - [Plugins Help](#plugins-help)
+    - [Config Help](#config-help)
+    - [Tests Help](#tests-help)
+- [Highlight Version Info](#highlight-version-info)
+
+-----
+
 # Command Line Help
 
-For a quick-reference, here’s the text output of the `highlight --help` command:
+Here’s the text output of the `highlight --help` command:
 
 ```
 USAGE: highlight [OPTIONS]... [FILES]...
@@ -166,12 +183,132 @@ Refer to README files how to apply plug-ins to customize the output.
 
 Updates and information: http://www.andre-simon.de/
 ```
+# Topic-Specific Help
 
+Highlight v3.49 introduced topic-specific help via the `--help=<topic>` option, where `<topic>` can be one of following: `syntax`, `theme`, `plugin`, `config` or `test`.
+
+## Syntax Help
+
+Here’s the text output of the `highlight --help=syntax` command:
+
+```
+SYNTAX HELP:
+
+A language definition describes syntax elements of a programming language which
+will be highlighted by different colours and font types.
+
+These definitions are saved as Lua scripts in HL_DATA_DIR/langDefs.
+File extensions and shebangs are mapped to language definitions in 
+filetypes.conf (see --print-config for the configuration search paths).
+
+Apply custom language definitions with --config-file.
+
+Use plug-in scripts (--plug-in) to modify syntax parsing and output.
+
+Print all installed language definitions with --list-scripts=langs.
+
+Exemplary config files:
+c.lang:      C and C++ syntax file (compiled sources) 
+python.lang: Python syntax file    (script sources)
+ini.lang:    INI syntax file       (configuration)
+xml.lang:    XML syntax file       (markup)
+
+Refer to README files for configuration syntax and examples.
+```
+
+## Themes Help
+
+Here’s the text output of the `highlight --help=theme` command:
+
+```
+THEME HELP:
+
+A colour theme defines the formatting of recognized syntax elements.
+
+These descriptions are saved as Lua scripts in HL_DATA_DIR/themes.
+
+Apply custom themes with --config-file.
+
+Use plug-in scripts (--plug-in) to modify the formatting output.
+
+Print all installed themes with --list-scripts=themes.
+
+Use --base16 to read a theme of the Base16 set.
+
+Exemplary config files:
+darkspectrum.theme: dark canvas (vim) 
+edit-eclipse:       light canvas (IDE)
+bespin.lang:        dark canvas  (Base16)
+
+Refer to README files for configuration syntax and examples.
+```
+
+## Plugins Help
+
+Here’s the text output of the `highlight --help=plugin` command:
+
+```
+PLUG-IN HELP:
+
+The plug-in interface allows modifications of syntax parsing, colouring and
+the document's header and footer.
+
+The --plug-in option reads the path of a Lua script which overrides or
+enhances the settings of theme and language definition files. Plug-ins make
+it possible to apply costum settings without the need to edit installed
+configuration files.
+You can apply multiple plugins by using the --plug-in option more than once.
+
+Pass arguments to a plug-in with --plug-in-param.
+
+Print all installed themes with --list-scripts=plugins.
+
+Exemplary config files:
+cpp_qt.lua:             Add Qt keywords to C and C++ (simple structure)
+outhtml_codefold.lua:   Adds code folding for C style languages, and more (advanced)
+bash_ref_man7_org.lua:  Add man7.org reference links to Bash output (advanced)
+
+See README_PLUGINS.adoc for a detailed description and examples of packaged plugins.
+```
+
+## Config Help
+
+Here’s the text output of the `highlight --help=config` command:
+
+```
+CONFIG HELP:
+
+Highlight is configured by a set of Lua scripts and environment variables.
+See --print-config for the configuration file search paths.
+
+List of environment variables:
+HIGHLIGHT_DATADIR: sets the path to highlight's configuration scripts
+HIGHLIGHT_OPTIONS: may contain command line options, but no input file paths
+
+Highlight reads TERM and COLORTERM to determine the appropriate default output.
+```
+
+## Tests Help
+
+Here’s the text output of the `highlight --help=test` command:
+
+```
+SYNTAX TEST HELP:
+
+The syntax parsing can be validated with test state indicators embedded in comments.
+These are recognized in files saved as syntax_test_*.
+
+A test case is defined by two entities: column and expected state.
+The column is defined by ^ (here) or < (comment start / first column).
+This indicator points at the tested syntax element of the previous line.
+The state identifiers match the corresponding HTML output CSS class names.
+
+See README_TESTCASES.adoc for a detailed description and examples.
+```
 
 # Highlight Version Info
 
 And here’s the text output of the `highlight --version` command:
-
 
 ```
 
