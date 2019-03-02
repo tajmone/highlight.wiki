@@ -1,4 +1,4 @@
-    Highlight v3.48
+    Highlight v3.49
 
 <!--/////////////////////////////////////////////
     /// THIS IS AN AUTO-GENERATED DOCUMENT!!! ///
@@ -73,6 +73,7 @@ Packaged language definitions, obtained via `highlight --list-langs`
 | CSS                            | [`css.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/css.lang "View source file") |  |
 | D                              | [`d.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/d.lang "View source file") |  |
 | Dart                           | [`dart.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/dart.lang "View source file") |  |
+| delphi                         | [`delphi.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/delphi.lang "View source file") |  dpr pas |
 | Device Tree Source             | [`dts.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/dts.lang "View source file") |  dtsi |
 | Diff                           | [`diff.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/diff.lang "View source file") |  patch |
 | Dockerfile                     | [`docker.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/docker.lang "View source file") |  dockerfile |
@@ -81,6 +82,7 @@ Packaged language definitions, obtained via `highlight --list-langs`
 | Eiffel                         | [`eiffel.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/eiffel.lang "View source file") |  e se |
 | Elixir                         | [`elixir.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/elixir.lang "View source file") |  ex exs |
 | E-Mail treated as Markup       | [`email.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/email.lang "View source file") |  |
+| ERB Templates                  | [`erb.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/erb.lang "View source file") |  |
 | Erlang                         | [`erlang.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/erlang.lang "View source file") |  erl hrl |
 | Euphoria                       | [`euphoria.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/euphoria.lang "View source file") |  eu ew exw wxu |
 | Excel Formulas                 | [`excel.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/excel.lang "View source file") |  |
@@ -144,6 +146,7 @@ Packaged language definitions, obtained via `highlight --list-langs`
 | MaxScript                      | [`ms.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/ms.lang "View source file") |  |
 | Maya                           | [`maya.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/maya.lang "View source file") |  mel |
 | Mercury                        | [`mercury.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/mercury.lang "View source file") |  |
+| Meson                          | [`meson.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/meson.lang "View source file") |  |
 | Microsoft PowerShell           | [`ps1.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/ps1.lang "View source file") |  |
 | Miranda                        | [`miranda.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/miranda.lang "View source file") |  |
 | mIRC Scripting                 | [`msl.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/msl.lang "View source file") |  nbs |
@@ -192,7 +195,7 @@ Packaged language definitions, obtained via `highlight --list-langs`
 | Progress                       | [`progress.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/progress.lang "View source file") |  p w |
 | Prolog                         | [`pro.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/pro.lang "View source file") |  pro |
 | Pure                           | [`pure.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/pure.lang "View source file") |  |
-| PureBASIC                      | [`purebasic.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/purebasic.lang "View source file") |  pb pbi |
+| PureBASIC                      | [`purebasic.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/purebasic.lang "View source file") |  pb pbf pbi |
 | Pyrex                          | [`pyrex.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/pyrex.lang "View source file") |  pyx |
 | Python                         | [`python.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/python.lang "View source file") |  py |
 | QMake Project                  | [`qmake.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/qmake.lang "View source file") |  |
@@ -216,6 +219,7 @@ Packaged language definitions, obtained via `highlight --list-langs`
 | Smalltalk                      | [`smalltalk.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/smalltalk.lang "View source file") |  gst sq st |
 | SNMP                           | [`snmp.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/snmp.lang "View source file") |  mib smi |
 | SNOBOL                         | [`snobol.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/snobol.lang "View source file") |  sno |
+| Solidity                       | [`solidity.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/solidity.lang "View source file") |  sol |
 | SPIN SQL                       | [`spn.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/spn.lang "View source file") |  |
 | Squirrel                       | [`squirrel.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/squirrel.lang "View source file") |  nut |
 | Standard ML                    | [`sml.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/sml.lang "View source file") |  |
@@ -226,7 +230,9 @@ Packaged language definitions, obtained via `highlight --list-langs`
 | Sybase SQL                     | [`sybase.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/sybase.lang "View source file") |  |
 | Tcl/Tk                         | [`tcl.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/tcl.lang "View source file") |  itcl wish |
 | TCSH                           | [`tcsh.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/tcsh.lang "View source file") |  |
+| Terraform                      | [`terraform.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/terraform.lang "View source file") |  |
 | TeX and LaTeX                  | [`tex.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/tex.lang "View source file") |  cls sty |
+| TOML                           | [`toml.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/toml.lang "View source file") |  |
 | Transact-SQL                   | [`tsql.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/tsql.lang "View source file") |  |
 | TSX (TypeScript with React)    | [`tsx.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/tsx.lang "View source file") |  |
 | TTCN3                          | [`ttcn3.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/ttcn3.lang "View source file") |  |
