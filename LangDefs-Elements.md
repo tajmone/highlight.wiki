@@ -17,6 +17,8 @@ Useful references to Highlight syntax elements when creating your own Highlight 
     - [Highlight Defaults](#highlight-defaults)
     - [Regular Expressions](#regular-expressions)
 - [Syntax Elements](#syntax-elements)
+    - [Description](#description)
+    - [Categories](#categories)
     - [Keywords](#keywords)
     - [Comments](#comments)
     - [Strings](#strings)
@@ -25,7 +27,6 @@ Useful references to Highlight syntax elements when creating your own Highlight 
         - [RawPrefix](#rawprefix)
     - [PreProcessor](#preprocessor)
     - [NestedSections](#nestedsections)
-    - [Description](#description)
     - [Digits](#digits)
     - [Identifiers](#identifiers)
     - [Operators](#operators)
@@ -79,6 +80,7 @@ The full list of supported syntax elements, one by one, with their [official doc
 
 |                 ELEMENT                  |      TYPE      | REQUIREMENT |
 |------------------------------------------|----------------|-------------|
+| [`Categories`][Categories]               | table          |             |
 | [`Comments`][Comments]                   | table          |             |
 | [`Description`][Description]             | string         | mandatory   |
 | [`Digits`][Digits]                       | string (RegEx) |             |
@@ -91,6 +93,83 @@ The full list of supported syntax elements, one by one, with their [official doc
 | [`PreProcessor`][PreProcessor]           | table          |             |
 | [`Strings`][Strings]                     | table          |             |
 
+Now let's look at each of these elements, one by one, starting with the most common ones.
+
+## Description
+
+```
+Description:       String, Defines syntax description
+```
+
+The `Description` is a mandatory element in every syntax, for it provides Highlight with a string by which it can represent it in output messages (eg. when [listing supported languages]).
+
+The description should be as short as possible, and usually it boils down to the syntax name (eg. `"Ruby"`, `"Python"`, or `"SASS/SCSS"`) but it might also contain clarifying text (eg. `"TSX (TypeScript with React)"` or `"E-Mail treated as Markup"`). So, it's flexible enough to accomadate any reasonable description needs.
+
+Usage example:
+
+```lua
+Description="ERB Templates"
+```
+
+For practical examples on how the `Description` should look like, check the [Languages-List] Wiki page, which lists all the syntaxes that ship with Highlight. The text shown in the first column (__Language__) is actually taken from the `Description` of each syntax; and you can click on the next column to quickly view the source file of that syntax.
+
+## Categories
+
+```
+Categories:        Table, List of categories (config, source, script, etc)
+```
+
+This element was added in Highlight v3.49, to provide a quick way to filter languages by types when querying Highlight for the list of available syntaxes. For example, to list all the available markup syntaxes:
+
+```
+D:\>highlight --list-scripts=langs --list-cat=markup
+
+Installed language definitions matching "markup" (located in C:\Program Files\Highlight\langDefs\):
+
+BBcode                        : bbcode
+CSS                           : css
+HTML                          : html ( htm jinja twig xhtml )
+LESS                          : less
+GitHub Flavored Markdown      : md ( markdown )
+Magic eXtensible Markup       : mxml
+QML                           : qml
+Relax NG                      : rnc
+SASS/SCSS                     : scss
+TeX and LaTeX                 : tex ( cls sty )
+TOML                          : toml
+Ansible YAML                  : yaml ( yml )
+```
+
+When creating a new syntax definition, you should add all the categories to which it belongs. Here are some meaningful category types, taken from the actual langDefs that ship with Highlight:
+
+|   category   |                                  examples                                 |
+|--------------|---------------------------------------------------------------------------|
+| `assembler`  | Fasm, ARM, PowerPC Assembler, Generic Assembler                           |
+| `config`     | INI, JSON, XML, Make, CMake, Dockerfile, Inno Setup, NSIS, PO translation |
+| `database`   | MSSQL, ABC, Excel Formulas, IDL, Lotus                                    |
+| `document`   | PDF, PostScript, BibTeX, Lua (for LuaTeX), SVG, TeX, LaTeX                |
+| `functional` | F#, Prolog, Scala                                                         |
+| `graphics`   | Graphviz, SVG, POV-Ray                                                    |
+| `hardware`   | Verilog, VHDL                                                             |
+| `javascript` | JSX, TSX (TypeScript with React), vue.js                                  |
+| `markup`     | HTML, CSS, LESS, SASS/SCSS, Markdown, BBcode, TeX, LaTeX                  |
+| `protocol`   | BNF, ABNF, EBNF, JSON, XML, Apache Config, Yang                           |
+| `scientific` | Matlab, Maple, Modelica, R, Scilab                                        |
+| `script`     | Ruby, PHP, Python, Make, CMake, Lua (for LuaTeX), Inno Setup              |
+| `shell`      | Bash, PowerShell, TCSH                                                    |
+| `source`     | C, C++, PHP, ActionScript, AppleScript, GDScript, F#, R                   |
+| `template`   | ERB Templates                                                             |
+| `text`       | Diff, Plain text                                                          |
+
+As you can see from the above table, many syntaxes fall under more than one category. For example, Make, CMake and Inno Setup belong to both `script` and `config`. PHP belongs to both source and script. And so on.
+
+The categories should be intuitive enough to understand, and you're free to use a new category if your syntax definitions requires it. Just keep in mind that the whole idea behind the categories is to help end users filter out quickly and intuitively languages (including in automated scripts), so avoid "keyword spamming" and stick to using only categories which make sense as a filtering criteria.
+
+Usage example:
+
+```lua
+Categories = {"source", "script"}
+```
 
 ## Keywords
 
@@ -232,11 +311,6 @@ NestedSections = {Lang, Delimiter= {} }
   Delimiter: List, contains open and close delimiters of the code section
 ```
 
-## Description
-
-```
-Description:       String, Defines syntax description
-```
 
 ## Digits
 
@@ -326,6 +400,10 @@ This setting determines if source files should be treated cases-senstively or no
                                REFERENCE LINKS                                
 ------------------------------------------------------------------------------>
 
+[listing supported languages]: ./Languages-List "See Wiki page 'Languages List'"
+
+<!---------------------------------- RegEx ----------------------------------->
+
 [Boost]: https://www.boost.org/ "Visit Boost website"
 [xpressive]: https://www.boost.org/doc/libs/1_46_1/doc/html/xpressive/user_s_guide.html "Go to xpressive's online documentation"
 [Regular-Expressions.info]: https://www.regular-expressions.info/ "Visit Regular-Expressions.info"
@@ -365,13 +443,13 @@ This setting determines if source files should be treated cases-senstively or no
 
 [LangDefs-Debugging]: ./LangDefs-Debugging "See Wiki page 'Debugging Language Definitions'"
 [LangDefs-Testing]: ./LangDefs-Testing "See Wiki page 'Testing Language Definitions'"
-
+[Languages-List]: ./Languages-List "See Wiki page 'Languages List'"
 [Lua-Basics]: ./Lua-Basics "See Wiki page 'Lua Basics'"
-
 [Parser-States]: ./Parser-States "See Wiki page 'Parser Workflow' for insights into Highlight's parser workflow"
 
 <!------------------------- Wiki Page Cross Reference ------------------------>
 
+[Categories]: #categories
 [Comments]: #comments
 [Description]: #description
 [Digits]: #digits
