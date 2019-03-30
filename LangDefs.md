@@ -1,4 +1,4 @@
-    Highlight v3.48
+    Highlight v3.49
 
 # Highlight Languages Definitions
 

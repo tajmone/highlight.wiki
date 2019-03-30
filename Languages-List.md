@@ -1,4 +1,4 @@
-    Highlight v3.49
+    Highlight v3.50
 
 <!--/////////////////////////////////////////////
     /// THIS IS AN AUTO-GENERATED DOCUMENT!!! ///
@@ -15,7 +15,7 @@ See the README file for other user defined locations.
 
 # Languages List
 
-Packaged language definitions, obtained via `highlight --list-langs`
+Packaged language definitions, obtained via `highlight --list-scripts=langs`
 
 | Language | Filename | Extensions |
 |:---------|:---------|:-----------|
@@ -70,6 +70,7 @@ Packaged language definitions, obtained via `highlight --list-langs`
 | Coffeescript Block Regex       | [`cs_block_regex.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/cs_block_regex.lang "View source file") |  |
 | ColdFusion MX                  | [`coldfusion.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/coldfusion.lang "View source file") |  cfc cfm |
 | Crack                          | [`crk.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/crk.lang "View source file") |  |
+| Crystal                        | [`crystal.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/crystal.lang "View source file") |  cr |
 | CSS                            | [`css.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/css.lang "View source file") |  |
 | D                              | [`d.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/d.lang "View source file") |  |
 | Dart                           | [`dart.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/dart.lang "View source file") |  |
@@ -172,6 +173,7 @@ Packaged language definitions, obtained via `highlight --list-langs`
 | Objective Caml                 | [`ocaml.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/ocaml.lang "View source file") |  ml mli |
 | Octave                         | [`octave.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/octave.lang "View source file") |  |
 | OpenObjectRexx                 | [`oorexx.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/oorexx.lang "View source file") |  |
+| OpenSCAD                       | [`scad.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/scad.lang "View source file") |  |
 | Oz                             | [`oz.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/oz.lang "View source file") |  |
 | Paradox                        | [`paradox.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/paradox.lang "View source file") |  sc |
 | Pascal                         | [`pas.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/pas.lang "View source file") |  |
@@ -215,6 +217,7 @@ Packaged language definitions, obtained via `highlight --list-langs`
 | SASS/SCSS                      | [`scss.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/scss.lang "View source file") |  |
 | Scala                          | [`scala.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/scala.lang "View source file") |  |
 | Scilab                         | [`scilab.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/scilab.lang "View source file") |  sce sci |
+| Slim (experimental)            | [`slim.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/slim.lang "View source file") |  |
 | SMALL                          | [`small.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/small.lang "View source file") |  sma |
 | Smalltalk                      | [`smalltalk.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/smalltalk.lang "View source file") |  gst sq st |
 | SNMP                           | [`snmp.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/snmp.lang "View source file") |  mib smi |

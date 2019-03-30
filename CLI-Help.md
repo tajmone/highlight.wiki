@@ -1,4 +1,4 @@
-    Highlight v3.49
+    Highlight v3.50
 
 <!--/////////////////////////////////////////////
     /// THIS IS AN AUTO-GENERATED DOCUMENT!!! ///
@@ -45,6 +45,8 @@ General options:
  -P, --progress                 print progress bar in batch mode
  -q, --quiet                    supress progress info in batch mode
  -S, --syntax=<type>            specify type of source code
+     --syntax-by-name=<name>    specify type of source code by given name
+                                  will not read a file of this name, useful for stdin
  -v, --verbose                  print debug info
      --force                    generate output if input syntax is unknown
      --list-scripts=<type>      list installed scripts
@@ -312,7 +314,7 @@ And here’s the text output of the `highlight --version` command:
 
 ```
 
- highlight version 3.49
+ highlight version 3.50
  Copyright (C) 2002-2019 Andre Simon <a dot simon at mailbox.org>
 
  Argparser class
