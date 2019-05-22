@@ -1,4 +1,4 @@
-    Highlight v3.50
+    Highlight v3.51
 
 <!--/////////////////////////////////////////////
     /// THIS IS AN AUTO-GENERATED DOCUMENT!!! ///
@@ -40,6 +40,7 @@ Packaged language definitions, obtained via `highlight --list-scripts=langs`
 | ARM                            | [`arm.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/arm.lang "View source file") |  |
 | AS/400 CL                      | [`as400cl.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/as400cl.lang "View source file") |  |
 | ASCEND                         | [`ascend.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/ascend.lang "View source file") |  a4c |
+| AsciiDoc                       | [`asciidoc.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/asciidoc.lang "View source file") |  |
 | AutoHotKey                     | [`autohotkey.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/autohotkey.lang "View source file") |  ahk |
 | AutoIt                         | [`autoit.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/autoit.lang "View source file") |  au3 |
 | Avenue                         | [`avenue.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/avenue.lang "View source file") |  |
@@ -86,6 +87,7 @@ Packaged language definitions, obtained via `highlight --list-scripts=langs`
 | ERB Templates                  | [`erb.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/erb.lang "View source file") |  |
 | Erlang                         | [`erlang.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/erlang.lang "View source file") |  erl hrl |
 | Euphoria                       | [`euphoria.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/euphoria.lang "View source file") |  eu ew exw wxu |
+| EXAPUNKS                       | [`exapunks.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/exapunks.lang "View source file") |  exa exapunks |
 | Excel Formulas                 | [`excel.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/excel.lang "View source file") |  |
 | Express                        | [`express.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/express.lang "View source file") |  exp |
 | Extended Backus-Naur Form      | [`ebnf.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/ebnf.lang "View source file") |  |
@@ -113,7 +115,7 @@ Packaged language definitions, obtained via `highlight --list-scripts=langs`
 | Icon                           | [`icon.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/icon.lang "View source file") |  icn |
 | IDL                            | [`idl.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/idl.lang "View source file") |  |
 | Informix                       | [`informix.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/informix.lang "View source file") |  4gl |
-| INI                            | [`ini.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/ini.lang "View source file") |  desktop doxyfile |
+| INI                            | [`ini.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/ini.lang "View source file") |  desktop doxyfile kdev3 |
 | Inno Setup                     | [`innosetup.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/innosetup.lang "View source file") |  iss |
 | Interactive Data Language      | [`idlang.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/idlang.lang "View source file") |  |
 | INTERLIS                       | [`interlis.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/interlis.lang "View source file") |  ili |

@@ -1,4 +1,4 @@
-    Highlight v3.50
+    Highlight v3.51
 
 <!--/////////////////////////////////////////////
     /// THIS IS AN AUTO-GENERATED DOCUMENT!!! ///
@@ -103,8 +103,9 @@ Output formatting options:
      --wrap-no-numbers          omit line numbers of wrapped lines
                                   (assumes -l)
  -z, --zeroes                   pad line numbers with 0's
-     --base16                   use a theme of the Base16 collection
+     --base16[=theme]           use a theme of the Base16 collection
      --delim-cr                 set CR as end-of-line delimiter (MacOS 9)
+     --isolate                  output each syntax token separately (verbose output)
      --keep-injections          output plug-in injections in spite of -f
      --kw-case=<case>           change case of case insensitive keywords
                                   <case> =  [upper, lower, capitalize]
@@ -314,7 +315,7 @@ And here’s the text output of the `highlight --version` command:
 
 ```
 
- highlight version 3.50
+ highlight version 3.51
  Copyright (C) 2002-2019 Andre Simon <a dot simon at mailbox.org>
 
  Argparser class
