@@ -1,14 +1,14 @@
-    Highlight v3.49
+    Highlight v3.53
 
 # Languages Definitions Syntax Elements
 
 Useful references to Highlight syntax elements when creating your own Highlight syntax definition files.
 
 
-
 -----
 
 **Table of Contents**
+
 
 <!-- MarkdownTOC autolink="true" bracket="round" autoanchor="false" lowercase="only_ascii" uri_encoding="true" levels="1,2,3" -->
 
@@ -20,6 +20,7 @@ Useful references to Highlight syntax elements when creating your own Highlight 
     - [Description](#description)
     - [Categories](#categories)
     - [Keywords](#keywords)
+        - [Keywords Format Hints](#keywords-format-hints)
     - [Comments](#comments)
     - [Strings](#strings)
         - [Escape](#escape)
@@ -174,19 +175,49 @@ Categories = {"source", "script"}
 ## Keywords
 
 ```
-Keywords = { Id, List|Regex, Group? }
+Keywords = { { Id, List|Regex, Group?, Priority?, Constraints? } }
 
-  Id:    Integer, keyword group id (values 1-4, can be reused for several keyword
-         groups)
-  List:  List, list of keywords
-  Regex: String, regular expression
-  Group: Integer, capturing group id of regular expression, defines part of regex
-         which should be returned as keyword (optional; if not set, the match
-         with the highest group number is returned (counts from left to right))
+  Id:          Integer, keyword group id (can be reused for several groups).
+               Default themes support 4 and base16 themes 6 groups.
+  List:        List, list of keywords
+  Regex:       String, regular expression
+  Group:       Integer, capturing group id of regular expression, defines part of
+               regex which should be returned as keyword (optional; if not set,
+               the match with the highest group number is returned (counts from
+               left to right))
+  Priority:    Integer, if not zero no more regexes will be evaluated if this
+               regex matches
+  Constraints: table consisting of:
+               Line: Integer, limit match to line number,
+               Filename: String, limit match to input file name
+
+Regular expressions are evaluated in the their order within Keywords. If a regex
+does not appear to match, there might be a conflicting expression listed before.
 ```
 
 
 > __IMPORTANT__ — If you set [`IgnoreCase = true`][IgnoreCase], remember to keep all keywords in lowercase, otherwise they will never match a token. This is due to the fact that for case insensitive comparison, all parsed tokens are converted to lower case before trying to match them against the entries in the keywords lists.
+
+For more info on the new `Priority` and `Constraints` elements (since HL v3.53), see:
+
+- [Issue #112](https://gitlab.com/saalen/highlight/issues/112#note_193995527)
+
+### Keywords Format Hints
+
+```
+KeywordFormatHints={ { Id, Bold?, Italic?, Underline? } }
+  Id:         Integer, keyword group id whose attributes should be changed
+  Bold:       Boolean, font weight property
+  Italic:     Boolean, font style property
+  Underline:  Boolean, font decoration property
+
+These hints may have no effect if multiple syntax types are highlighted in batch
+mode without --include-style.
+```
+
+For more info on the new `KeywordFormatHints` element (since HL v3.53), see:
+
+- [Issue #119](https://gitlab.com/saalen/highlight/issues/119#note_195487082)
 
 ## Comments
 
