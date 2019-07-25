@@ -1,4 +1,4 @@
-    Highlight v3.51
+    Highlight v3.52
 
 <!--/////////////////////////////////////////////
     /// THIS IS AN AUTO-GENERATED DOCUMENT!!! ///
@@ -112,6 +112,7 @@ Packaged language definitions, obtained via `highlight --list-scripts=langs`
 | haXe                           | [`haxe.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/haxe.lang "View source file") |  hx |
 | Hecl                           | [`hcl.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/hcl.lang "View source file") |  |
 | HTML                           | [`html.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/html.lang "View source file") |  htm jinja twig xhtml |
+| Hugo                           | [`hugo.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/hugo.lang "View source file") |  hug |
 | Icon                           | [`icon.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/icon.lang "View source file") |  icn |
 | IDL                            | [`idl.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/idl.lang "View source file") |  |
 | Informix                       | [`informix.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/informix.lang "View source file") |  4gl |

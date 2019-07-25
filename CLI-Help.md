@@ -1,4 +1,4 @@
-    Highlight v3.51
+    Highlight v3.52
 
 <!--/////////////////////////////////////////////
     /// THIS IS AN AUTO-GENERATED DOCUMENT!!! ///
@@ -315,7 +315,7 @@ And here’s the text output of the `highlight --version` command:
 
 ```
 
- highlight version 3.51
+ highlight version 3.52
  Copyright (C) 2002-2019 Andre Simon <a dot simon at mailbox.org>
 
  Argparser class
