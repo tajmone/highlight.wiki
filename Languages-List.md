@@ -1,4 +1,4 @@
-    Highlight v3.52
+    Highlight v3.53
 
 <!--/////////////////////////////////////////////
     /// THIS IS AN AUTO-GENERATED DOCUMENT!!! ///
@@ -95,6 +95,7 @@ Packaged language definitions, obtained via `highlight --list-scripts=langs`
 | FAME                           | [`fame.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/fame.lang "View source file") |  fame |
 | fasm                           | [`fasm.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/fasm.lang "View source file") |  inc |
 | Felix                          | [`felix.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/felix.lang "View source file") |  flx |
+| Fish                           | [`fish.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/fish.lang "View source file") |  |
 | Fortran 77                     | [`fortran77.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/fortran77.lang "View source file") |  f for ftn |
 | Fortran 90                     | [`fortran90.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/fortran90.lang "View source file") |  f90 f95 |
 | Frink                          | [`frink.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/frink.lang "View source file") |  |
@@ -104,7 +105,8 @@ Packaged language definitions, obtained via `highlight --list-scripts=langs`
 | GDScript                       | [`gdscript.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/gdscript.lang "View source file") |  gd |
 | Generic Assembler              | [`assembler.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/assembler.lang "View source file") |  29k 68s 68x a51 asm x86 |
 | Generic config files           | [`conf.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/conf.lang "View source file") |  anacrontab |
-| GitHub Flavored Markdown       | [`md.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/md.lang "View source file") |  markdown |
+| GitHub Flavored Markdown       | [`markdown.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/markdown.lang "View source file") |  markdown md |
+| GitHub Flavored Markdown       | [`md.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/md.lang "View source file") |  |
 | Go                             | [`go.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/go.lang "View source file") |  |
 | Graphviz                       | [`graphviz.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/graphviz.lang "View source file") |  dot |
 | Haskell                        | [`haskell.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/haskell.lang "View source file") |  hs |

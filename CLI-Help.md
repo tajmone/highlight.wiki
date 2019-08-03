@@ -1,4 +1,4 @@
-    Highlight v3.52
+    Highlight v3.53
 
 <!--/////////////////////////////////////////////
     /// THIS IS AN AUTO-GENERATED DOCUMENT!!! ///
@@ -48,11 +48,13 @@ General options:
      --syntax-by-name=<name>    specify type of source code by given name
                                   will not read a file of this name, useful for stdin
  -v, --verbose                  print debug info
-     --force                    generate output if input syntax is unknown
+     --force[=syntax]           generate output if input syntax is unknown
      --list-scripts=<type>      list installed scripts
                                   <type> = [langs, themes, plugins]
      --list-cat=<categories>    filter the scripts by the given categories
                                   (example: --list-cat='source;script')
+     --max-size=<size>          set maximum input file size
+                                  (examples: 512M, 1G; default: 256M)
      --plug-in=<script>         execute Lua plug-in script; repeat option to
                                   execute multiple plug-ins
      --plug-in-param=<value>    set plug-in input parameter
@@ -315,7 +317,7 @@ And here’s the text output of the `highlight --version` command:
 
 ```
 
- highlight version 3.52
+ highlight version 3.53
  Copyright (C) 2002-2019 Andre Simon <a dot simon at mailbox.org>
 
  Argparser class
