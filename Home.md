@@ -42,7 +42,6 @@ By contributing contents to this Wiki you shall implicitly accept that others mi
 
 - [Highlight website][Highlight]
 - [Highlight source at GitLab][HL GitLab]
-- [~~Highlight documentation Wiki~~](http://www.andre-simon.de/dokuwiki/doku.php) (official Wiki, dead link)
 
 
 <!-----------------------------------------------------------------------------
