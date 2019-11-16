@@ -1,4 +1,4 @@
-    Highlight v3.53
+    Highlight v3.54
 
 # Languages Definitions Syntax Elements
 
@@ -33,6 +33,11 @@ Useful references to Highlight syntax elements when creating your own Highlight 
     - [Operators](#operators)
     - [EnableIndentation](#enableindentation)
     - [IgnoreCase](#ignorecase)
+- [Advanced Syntax Functions](#advanced-syntax-functions)
+    - [AddKeyword\(\)](#addkeyword)
+    - [AddPersistentState\(\)](#addpersistentstate)
+    - [OnStateChange\(\)](#onstatechange)
+    - [RemoveKeyword\(\)](#removekeyword)
 - [Related Wiki Pages](#related-wiki-pages)
 - [External Links](#external-links)
     - [Highlight Documentation](#highlight-documentation)
@@ -74,6 +79,7 @@ All other definition are empty/false by default.
 ## Regular Expressions
 
 Creating a language definition requires knowledge of regular expressions (aka RegExs). Highlight uses [Boost]'s "[xpressive]" library for regular expressions. You can find links to RegEx resources in the _[Regular Expressions References]_ section.
+
 
 # Syntax Elements
 
@@ -267,7 +273,7 @@ Highlight's default built-in `Escape` definition:
 
 #### Restricting Escape Sequences to Strings
 
-Escape sequences are not restricted to occur inside strings only, they will be matched anywhere in the source code (some languages, like Perl and Bash, allow their use anywhere). Usually this doesn't constitute a problem, but in some languages this uncostrained behaviour might cause false positives matches; in such cases you'll need to restrict escape sequences occurence to inside-strings context only by implementing a custom hook via the `OnStateChange()` function:
+Escape sequences are not restricted to occur inside strings only, they will be matched anywhere in the source code (some languages, like Perl and Bash, allow their use anywhere). Usually this doesn't constitute a problem, but in some languages this uncostrained behaviour might cause false positives matches; in such cases you'll need to restrict escape sequences occurence to inside-strings context only by implementing a custom hook via the [`OnStateChange()`][OnStateChange()] function:
 
 ``` lua
 function OnStateChange(oldState, newState, token, kwgroup)
@@ -397,6 +403,105 @@ This setting determines if source files should be treated cases-senstively or no
 
 > __IMPORTANT__ — If you set `IgnoreCase = true`, remember to keep all keywords in lowercase, otherwise they will never match a token. This is due to the fact that for case insensitive comparison, all parsed tokens are converted to lower case before trying to match them against the entries in the keywords lists.
 
+
+# Advanced Syntax Functions
+
+Advanced users can exploit some built-in functions to handle complex syntaxes and edge cases.
+
+- [`AddKeyword()`][AddKeyword()]
+- [`AddPersistentState()`][AddPersistentState()]
+- [`OnStateChange()`][OnStateChange()]
+- [`RemoveKeyword()`][RemoveKeyword()]
+
+## AddKeyword()
+
+The `AddKeyword` function will add a keyword to one of the the internal keyword
+lists. It has no effect if the keyword was added before. Keywords added with `AddKeyword` will remain active for all files of the same syntax if highlight is in batch mode.
+
+```
+AddKeyword(keyword, kwGroupID)
+
+  Parameters: keyword:   string which should be added to a keyword list
+              kwGroupID: keyword group ID of the keyword
+  Returns:    true if successful
+```
+
+For more info, see:
+
+- [`README_PLUGINS` » 3.1. FUNCTIONS ADDKEYWORD/REMOVEKEYWORD][README_PLUGINS 3.1]
+
+## AddPersistentState()
+
+This function enables storage of keywords and keyword ranges in a plug-in file.
+If the syntax contains elements which depend on a context, you can highlight them although this context is lost in other input files or code sections.
+The invocation of `AddPersistentState` will cause highlight to save a plug-in as temporary file and parse input files using this plug-in again if necessary.
+
+```
+AddPersistentState(keyword, kwGroupID)
+
+  Parameters: keyword:   string which should be added to a keyword list
+              kwGroupID: keyword group ID of the keyword
+  Returns:    true if successful
+```
+
+```
+AddPersistentState(lineno, kwGroupID, column, length)
+
+  Parameters: lineno:    line number
+              kwGroupID: the keyword group ID
+              column:    column
+              length:    length of the keyword
+  Returns:    true if successful
+```
+
+For more info, see:
+
+- [`README_PLUGINS` » 3.2. FUNCTION ADDPERSISTENTSTATED][README_PLUGINS 3.2]
+
+## OnStateChange()
+
+This function is hooked whenever an internal state changes (e.g. from
+`HL_STANDARD` to `HL_KEYWORD` if a keyword is found). It can be used to alter
+the new state or to manipulate syntax elements like keyword lists.
+
+```
+OnStateChange(oldState, newState, token, kwGroupID, lineno, column)
+
+  Hook Event: Highlighting parser state change
+  Parameters: oldState:  old state
+              newState:  intended new state
+              token:     the current token which triggered the new state
+              kwGroupID: if newState is HL_KEYWORD, the parameter
+                         contains the keyword group ID
+              lineno:    line number (since 3.50)
+              column:    line column (since 3.50)
+  Returns:    Correct state to continue OR HL_REJECT
+```
+
+By returning `HL_REJECT` the recognized token and state will be discarded; the
+first character of `token` will be outputted and highlighted as `oldState`.
+
+For more info, see:
+
+- [`README` » The function `OnStateChange`][README OnStateChange]
+- [`README_PLUGINS` » 3.3. FUNCTION ONSTATECHANGE][README_PLUGINS 3.3]
+
+## RemoveKeyword()
+
+The `RemoveKeyword` function erases the given keyword from the internal list.
+
+```
+RemoveKeyword(keyword)
+
+  Parameters: keyword:   string which should be removed from the keyword list
+  Returns:    true if successful
+```
+
+For more info, see:
+
+- [`README_PLUGINS` » 3.1. FUNCTIONS ADDKEYWORD/REMOVEKEYWORD][README_PLUGINS 3.1]
+
+
 # Related Wiki Pages
 
 - [Debugging Language Definitions][LangDefs-Debugging]
@@ -413,6 +518,9 @@ This setting determines if source files should be treated cases-senstively or no
         - [List of HL internal states variables][README HL States]
 - [`README_PLUGINS`][README_PLUGINS]:
     - "[3. SYNTAX CHUNK ELEMENTS][README_PLUGINS 3]"
+    - "[3.1. FUNCTIONS ADDKEYWORD/REMOVEKEYWORD][README_PLUGINS 3.1]"
+    - "[3.2. FUNCTION ADDPERSISTENTSTATE][README_PLUGINS 3.2]"
+    - "[3.3. FUNCTION ONSTATECHANGE][README_PLUGINS 3.3]"
 
 ## Regular Expressions References
 
@@ -457,12 +565,19 @@ This setting determines if source files should be treated cases-senstively or no
 
 [README HL States]: https://gitlab.com/saalen/highlight/blob/master/README.adoc#global-variables "Highlight README » List of internal highlighting states variables"
 
+[README OnStateChange]: https://gitlab.com/saalen/highlight#user-content-the-function-onstatechange "Highlight README » The function OnStateChange"
+
 <!-- README_PLUGINS -->
 
 [README_PLUGINS]: https://gitlab.com/saalen/highlight/blob/master/README_PLUGINS.adoc "Highlight README_PLUGINS"
 
 [README_PLUGINS 3]: https://gitlab.com/saalen/highlight/blob/master/README_PLUGINS.adoc#syntax-chunk-elements "Highlight README_PLUGINS » 3. SYNTAX CHUNK ELEMENTS"
 
+[README_PLUGINS 3.1]: https://gitlab.com/saalen/highlight/blob/master/README_PLUGINS.adoc#user-content-functions-addkeywordremovekeyword "Highlight README_PLUGINS » 3.1. FUNCTIONS ADDKEYWORD/REMOVEKEYWORD"
+
+[README_PLUGINS 3.2]: https://gitlab.com/saalen/highlight/blob/master/README_PLUGINS.adoc#user-content-function-addpersistentstate "Highlight README_PLUGINS » 3.2. FUNCTION ADDPERSISTENTSTATE"
+
+[README_PLUGINS 3.3]: https://gitlab.com/saalen/highlight/blob/master/README_PLUGINS.adoc#user-content-function-onstatechange "Highlight README_PLUGINS » 3.3. FUNCTION ONSTATECHANGE"
 
 <!--------------------------------- WikiPedia -------------------------------->
 
@@ -479,6 +594,8 @@ This setting determines if source files should be treated cases-senstively or no
 [Parser-States]: ./Parser-States "See Wiki page 'Parser Workflow' for insights into Highlight's parser workflow"
 
 <!------------------------- Wiki Page Cross Reference ------------------------>
+
+<!-- Syntax Elements -->
 
 [Categories]: #categories
 [Comments]: #comments
@@ -497,5 +614,12 @@ This setting determines if source files should be treated cases-senstively or no
 [Strings]: #strings
 
 [Regular Expressions References]: #regular-expressions-references "Jump to the External Links section on RegExs References"
+
+<!-- Syntax Functions -->
+
+[AddKeyword()]: #addkeyword
+[AddPersistentState()]: #addpersistentstate
+[OnStateChange()]: #onstatechange
+[RemoveKeyword()]: #removekeyword
 
 <!-- EOF -->
