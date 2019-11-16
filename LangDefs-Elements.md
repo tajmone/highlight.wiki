@@ -451,17 +451,17 @@ This setting determines if source files should be treated cases-senstively or no
 
 <!------------------------- Highlight Documentation -------------------------->
 
-[README]: https://github.com/tajmone/highlight/blob/master/README.adoc "View Highlight README on my GitHub fork"
+[README]: https://gitlab.com/saalen/highlight/blob/master/README.adoc "View Highlight README"
 
-[README 3.2]: https://github.com/tajmone/highlight/blob/master/README.adoc#language-definitions "Highlight README » Section 3.2 LANGUAGE DEFINITIONS"
+[README 3.2]: https://gitlab.com/saalen/highlight/blob/master/README.adoc#language-definitions "Highlight README » Section 3.2 LANGUAGE DEFINITIONS"
 
-[README HL States]: https://github.com/tajmone/highlight/blob/master/README.adoc#global-variables "Highlight README » List of internal highlighting states variables"
+[README HL States]: https://gitlab.com/saalen/highlight/blob/master/README.adoc#global-variables "Highlight README » List of internal highlighting states variables"
 
 <!-- README_PLUGINS -->
 
-[README_PLUGINS]: https://github.com/tajmone/highlight/blob/master/README_PLUGINS.adoc "Highlight README_PLUGINS"
+[README_PLUGINS]: https://gitlab.com/saalen/highlight/blob/master/README_PLUGINS.adoc "Highlight README_PLUGINS"
 
-[README_PLUGINS 3]: https://github.com/tajmone/highlight/blob/master/README_PLUGINS.adoc#syntax-chunk-elements "Highlight README_PLUGINS » 3. SYNTAX CHUNK ELEMENTS"
+[README_PLUGINS 3]: https://gitlab.com/saalen/highlight/blob/master/README_PLUGINS.adoc#syntax-chunk-elements "Highlight README_PLUGINS » 3. SYNTAX CHUNK ELEMENTS"
 
 
 <!--------------------------------- WikiPedia -------------------------------->

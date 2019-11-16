@@ -18,9 +18,9 @@ Notes on how to make Highlight CLI use custom lang defs, themes and plug-ins.
 - [Linux and Mac References](#linux-and-mac-references)
 - [Windows Tutorial](#windows-tutorial)
     - [Viewing Your Current Configuration](#viewing-your-current-configuration)
-    - [Custom Folders via `--data-dir`](#custom-folders-via---data-dir)
+    - [Custom Folders via `--data-dir`](#custom-folders-via-data-dir)
     - [Custom Folders via `HIGHLIGHT_DATADIR`](#custom-folders-via-highlight_datadir)
-    - [Combining Both `--data-dir` and `HIGHLIGHT_DATADIR`](#combining-both---data-dir-and-highlight_datadir)
+    - [Combining Both `--data-dir` and `HIGHLIGHT_DATADIR`](#combining-both-data-dir-and-highlight_datadir)
 - [Reference Links](#reference-links)
 
 <!-- /MarkdownTOC -->
@@ -224,7 +224,7 @@ Ultimately, which configuration files will be used depends largely on the conten
 
 # Reference Links
 
-- [Highlight `README` file][README] (my GitHub fork):
+- [Highlight `README` file][README]:
     - [`§ 3.8 CONFIG FILE SEARCH`][README 3.8]
 - [`/src/core/datadir.cpp`][datadir.cpp]
 
@@ -236,8 +236,8 @@ Ultimately, which configuration files will be used depends largely on the conten
 
 <!------------------------- Highlight Documentation -------------------------->
 
-[README]: https://github.com/tajmone/highlight/blob/master/README.adoc "View Highlight README on my GitHub fork"
-[README 3.8]: https://github.com/tajmone/highlight/blob/master/README.adoc#config-file-search "Highlight README § 3.8 CONFIG FILE SEARCH"
+[README]: https://gitlab.com/saalen/highlight/blob/master/README.adoc "View Highlight README"
+[README 3.8]: https://gitlab.com/saalen/highlight/blob/master/README.adoc#config-file-search "Highlight README § 3.8 CONFIG FILE SEARCH"
 
 <!------------------------- Highlight Source Files --------------------------->
 
