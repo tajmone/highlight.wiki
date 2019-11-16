@@ -1,4 +1,4 @@
-    Highlight v3.53
+    Highlight v3.54
 
 <!--/////////////////////////////////////////////
     /// THIS IS AN AUTO-GENERATED DOCUMENT!!! ///
@@ -45,6 +45,7 @@ Packaged language definitions, obtained via `highlight --list-scripts=langs`
 | AutoIt                         | [`autoit.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/autoit.lang "View source file") |  au3 |
 | Avenue                         | [`avenue.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/avenue.lang "View source file") |  |
 | Backus-Naur Form               | [`bnf.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/bnf.lang "View source file") |  |
+| Ballerina                      | [`ballerina.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/ballerina.lang "View source file") |  bal |
 | Bash                           | [`sh.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/sh.lang "View source file") |  bash ebuild eclass zsh |
 | BBcode                         | [`bbcode.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/bbcode.lang "View source file") |  |
 | BCPL                           | [`bcpl.lang`](https://gitlab.com/saalen/highlight/tree/master/langDefs/bcpl.lang "View source file") |  |

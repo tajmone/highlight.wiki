@@ -1,4 +1,4 @@
-    Highlight v3.53
+    Highlight v3.54
 
 <!--/////////////////////////////////////////////
     /// THIS IS AN AUTO-GENERATED DOCUMENT!!! ///
@@ -43,7 +43,7 @@ General options:
  -i, --input=<file>             name of single input file
  -o, --output=<file>            name of single output file
  -P, --progress                 print progress bar in batch mode
- -q, --quiet                    supress progress info in batch mode
+ -q, --quiet                    suppress progress info in batch mode
  -S, --syntax=<type>            specify type of source code
      --syntax-by-name=<name>    specify type of source code by given name
                                   will not read a file of this name, useful for stdin
@@ -260,7 +260,7 @@ the document's header and footer.
 
 The --plug-in option reads the path of a Lua script which overrides or
 enhances the settings of theme and language definition files. Plug-ins make
-it possible to apply costum settings without the need to edit installed
+it possible to apply custom settings without the need to edit installed
 configuration files.
 You can apply multiple plugins by using the --plug-in option more than once.
 
@@ -317,7 +317,7 @@ And here’s the text output of the `highlight --version` command:
 
 ```
 
- highlight version 3.53
+ highlight version 3.54
  Copyright (C) 2002-2019 Andre Simon <a dot simon at mailbox.org>
 
  Argparser class
